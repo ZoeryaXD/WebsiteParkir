@@ -16,15 +16,25 @@ exports.checkGateAccess = async (req, res) => {
 
   const normalizedPlate = bookingController.normalizePlate(plateNumber);
   const bookedSlot = parkingSlots.find(
-    slot => slot.category === 'BOOKING' && slot.bookedPlate && bookingController.normalizePlate(slot.bookedPlate) === normalizedPlate
+    slot => slot.bookedPlate && bookingController.normalizePlate(slot.bookedPlate) === normalizedPlate
   );
 
-  // Kendaraan tetap masuk; plat yang tidak terdaftar harus mencetak karcis.
   const availableSlots = parkingSlots.filter(
-    slot => slot.category === 'REGULAR' && slot.status === 'KOSONG' && !slot.currentPlate && !slot.activeTicketId
+    slot => slot.status === 'KOSONG' && !slot.bookedPlate && !slot.currentPlate && !slot.activeTicketId
   );
 
   if (bookedSlot) {
+    if (bookedSlot.status !== 'KOSONG' || bookedSlot.bookingDetectedAt) {
+      return res.status(409).json({
+        success: false,
+        access: 'DENIED',
+        message: 'Booking untuk plat ini sudah digunakan atau slot sudah terisi.',
+        gateOpen: false,
+        printTicket: false,
+        commands: { openGate: false, printTicket: false }
+      });
+    }
+
     const bookingTicket = ticketController.getTicketByBookingId(bookedSlot.bookingId);
     if (!bookingTicket || bookingTicket.status !== 'ACTIVE') {
       return res.status(409).json({ success: false, message: 'Tiket booking tidak aktif.' });
@@ -43,7 +53,7 @@ exports.checkGateAccess = async (req, res) => {
       allocatedSlot: bookedSlot.id,
       bookingExpiresAt: bookedSlot.bookingExpiresAt,
       ticket: await ticketController.createTicketPresentation(bookingTicket),
-      message: `Selamat datang! Silakan menuju Slot ${bookedSlot.id}`,
+      message: `Plat booking valid di palang. Silakan menuju Slot ${bookedSlot.id}`,
       gateOpen: true,
       printTicket: false,
       commands: { openGate: true, printTicket: false }
@@ -55,7 +65,7 @@ exports.checkGateAccess = async (req, res) => {
     return res.status(409).json({
       success: false,
       access: 'DENIED',
-      message: 'Tidak ada slot reguler yang tersedia.',
+      message: 'Tidak ada slot parkir yang tersedia.',
       gateOpen: false,
       printTicket: false,
       commands: { openGate: false, printTicket: false }
@@ -80,7 +90,7 @@ exports.checkGateAccess = async (req, res) => {
     type: 'REGULAR_TICKET',
     allocatedSlot: allocatedSlot.id,
     ticket: ticketPresentation,
-    message: 'Karcis fisik dicetak. Silakan masuk.',
+    message: 'Tidak ada booking aktif untuk plat ini. Karcis fisik dicetak; silakan masuk.',
     gateOpen: true,
     printTicket: true,
     commands: { openGate: true, printTicket: true }

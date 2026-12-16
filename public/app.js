@@ -27,20 +27,12 @@ socket.on('SLOT_UPDATE', (slots) => {
   renderParkingGrid(slots);
 });
 
-// 2. Terima Trigger Alarm Mismatch
-socket.on('ALARM_TRIGGERED', (alarmData) => {
-  const banner = document.getElementById('alarm-banner');
-  const detail = document.getElementById('alarm-detail');
-
-  detail.innerText = alarmData.message;
-  banner.classList.remove('hidden');
-});
-
-// 3. Terima Transaksi Selesaih
+// 2. Terima Transaksi Selesai
 socket.on('TRANSACTION_COMPLETED', (log) => {
   addTransactionRow(log);
 });
 
+loadParkingSlots();
 loadTransactionHistory();
 
 // ==========================================
@@ -51,18 +43,13 @@ function renderParkingGrid(slots) {
   const gridContainer = document.getElementById('parking-grid');
   gridContainer.innerHTML = '';
 
-  const rows = [
-    { category: 'REGULAR', title: 'Baris A', description: 'Kendaraan tanpa booking' },
-    { category: 'BOOKING', title: 'Baris B', description: 'Kendaraan dengan booking' }
-  ];
-
-  rows.forEach(row => {
-    const rowSlots = slots.filter(slot => slot.category === row.category);
+  ['A', 'B', 'C', 'D'].forEach(block => {
+    const rowSlots = slots.filter(slot => (slot.block || slot.id[0]) === block);
     const rowContainer = document.createElement('section');
     rowContainer.innerHTML = `
       <div class="flex items-baseline justify-between mb-3">
-        <h3 class="font-semibold text-slate-200">${row.title}</h3>
-        <p class="text-xs text-slate-400">${row.description}</p>
+        <h3 class="font-semibold text-slate-200">Blok ${block}</h3>
+        <p class="text-xs text-slate-400">${rowSlots.length} slot</p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
     `;
@@ -77,10 +64,10 @@ function renderParkingGrid(slots) {
       cardBg = 'bg-rose-950/40 border-rose-600/50 text-rose-200';
       badgeBg = 'bg-rose-500/20 text-rose-300';
       statusText = 'TERISI';
-    } else if (slot.category === 'BOOKING') {
+    } else if (slot.bookedPlate) {
       cardBg = 'bg-amber-950/40 border-amber-600/50 text-amber-200';
       badgeBg = 'bg-amber-500/20 text-amber-300';
-      statusText = slot.bookedPlate ? 'BOOKED' : 'BOOKING';
+      statusText = 'BOOKED';
     }
 
     const html = `
@@ -91,7 +78,7 @@ function renderParkingGrid(slots) {
         </div>
         
         <div class="space-y-1 text-xs">
-          ${slot.category === 'BOOKING' ? `<p class="text-amber-400/90 text-[11px]">Booking: <b>${slot.bookedPlate || 'Belum dipesan'}</b></p>` : ''}
+          ${slot.bookedPlate ? `<p class="text-amber-400/90 text-[11px]">Booking: <b>${slot.bookedPlate}</b></p>` : ''}
           ${slot.currentPlate ? `<p class="text-rose-300 font-mono">🚗 Plat: <b>${slot.currentPlate}</b></p>` : ''}
         </div>
 
@@ -106,6 +93,19 @@ function renderParkingGrid(slots) {
 
     gridContainer.appendChild(rowContainer);
   });
+}
+
+async function loadParkingSlots() {
+  try {
+    const response = await fetch('/api/slots');
+    const result = await response.json();
+    if (!response.ok || !result.success || !Array.isArray(result.data)) {
+      throw new Error('Status slot parkir tidak dapat dimuat.');
+    }
+    renderParkingGrid(result.data);
+  } catch (error) {
+    console.error('Gagal memuat status slot parkir:', error);
+  }
 }
 
 function addTransactionRow(log) {
@@ -146,10 +146,6 @@ async function loadTransactionHistory() {
   }
 }
 
-function dismissAlarm() {
-  document.getElementById('alarm-banner').classList.add('hidden');
-}
-
 // ==========================================
 // SIMULATOR HANDLERS (API CALLS)
 // ==========================================
@@ -182,20 +178,4 @@ async function simUpdateIR() {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ slotId, status })
   });
-}
-
-async function simVerifyConveyor() {
-  const slotId = document.getElementById('sim-cam-slot').value;
-  const detectedPlate = document.getElementById('sim-cam-plate').value;
-
-  const res = await fetch('/api/verify-slot', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ slotId, detectedPlate })
-  });
-
-  const data = await res.json();
-  const resultDiv = document.getElementById('slot-scan-result');
-  resultDiv.classList.remove('hidden');
-  resultDiv.innerText = data.message || `${data.status}: ${data.type || 'slot'}`;
 }

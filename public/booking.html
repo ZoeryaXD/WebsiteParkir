@@ -24,14 +24,14 @@
     <section class="page-heading">
       <p class="eyebrow">RESERVASI PARKIR</p>
       <h1>Amankan tempat parkirmu.</h1>
-      <p class="heading-copy">Pilih slot di baris booking dan daftarkan plat kendaraan.</p>
+      <p class="heading-copy">Pilih slot kosong di blok mana pun dan daftarkan plat kendaraan.</p>
     </section>
 
     <div class="booking-layout">
       <section class="slot-section" aria-labelledby="slots-heading">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">BARIS B</p>
+            <p class="eyebrow">BLOK A-D</p>
             <h2 id="slots-heading">Pilih slot</h2>
           </div>
           <span id="availability-count" class="availability-count" aria-live="polite">Memuat slot...</span>
@@ -58,7 +58,7 @@
         <form id="booking-form">
           <label for="plate-number">Plat nomor kendaraan</label>
           <input id="plate-number" name="plateNumber" type="text" maxlength="20" autocomplete="off" placeholder="Contoh: B 1234 ABC" required>
-          <p class="input-hint">Gunakan plat yang sama saat kendaraan terdeteksi kamera.</p>
+          <p class="input-hint">Gunakan plat yang sama saat kendaraan diperiksa di palang masuk.</p>
 
           <div class="selected-slot-line">
             <span>Slot pilihan</span>
@@ -70,7 +70,7 @@
           </button>
         </form>
 
-        <p class="expiry-note"><span aria-hidden="true">◷</span> Booking berlaku 1 jam. Slot dilepas otomatis jika kendaraan belum terdeteksi di gate atau slot parkir.</p>
+        <p class="expiry-note"><span aria-hidden="true">◷</span> Booking berlaku 1 jam. Slot dilepas otomatis jika kendaraan belum diverifikasi di palang masuk.</p>
         <div id="booking-message" class="booking-message" role="status" aria-live="polite" hidden></div>
         <article id="digital-ticket" class="digital-ticket" aria-live="polite" hidden>
           <p class="eyebrow">KARCIS DIGITAL</p>
@@ -90,7 +90,7 @@
 
     <footer class="page-footer">
       <span>SMART PARKING <span id="connection-status">Menghubungkan...</span></span>
-      <span>Reservasi slot khusus baris B</span>
+      <span>Reservasi tersedia di blok A-D</span>
     </footer>
   </main>
 

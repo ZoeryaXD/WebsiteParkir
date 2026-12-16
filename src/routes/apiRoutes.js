@@ -21,7 +21,5 @@ router.post('/bookings', bookingController.createBooking);
 router.post('/gate-entry', gateController.checkGateAccess);
 router.post('/gate/check', gateController.checkGateAccess);
 router.post('/slot/ir', slotController.updateIRSensor);
-router.post('/verify-slot', slotController.verifyConveyorCam);
-router.post('/slot/conveyor', slotController.verifyConveyorCam);
 
 module.exports = router;

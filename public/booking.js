@@ -63,7 +63,7 @@ function renderBookingSlots() {
     const state = document.createElement('span');
     state.className = 'slot-state';
     state.innerHTML = '<i class="state-dot" aria-hidden="true"></i>';
-    state.append(available ? 'Tersedia' : 'Terbooking');
+    state.append(available ? 'Tersedia' : slot.occupied ? 'Terisi' : slot.booked ? 'Terbooking' : 'Tidak tersedia');
     button.append(name, state);
 
     if (available) {
@@ -113,7 +113,7 @@ bookingForm.addEventListener('submit', async event => {
     renderDigitalTicket(result.booking.ticket);
     selectedSlotId = null;
     selectedSlotLabel.textContent = bookedSlot;
-    showBookingMessage(`Booking slot ${bookedSlot} berhasil. Plat ${result.booking.plateNumber} harus terdeteksi sebelum ${expiresAt.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}.`);
+    showBookingMessage(`Booking slot ${bookedSlot} berhasil. Plat ${result.booking.plateNumber} harus diverifikasi di palang sebelum ${expiresAt.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}.`);
     startExpiryCountdown(expiresAt);
     await loadBookingSlots();
   } catch (error) {
@@ -171,7 +171,7 @@ function syncActiveBooking() {
   if (booking?.detected) {
     clearInterval(countdownTimer);
     countdownTimer = null;
-    showBookingMessage(`Plat ${activeBooking.plateNumber} sudah terdeteksi. Booking slot ${activeBooking.slotId} tetap aktif.`);
+    showBookingMessage(`Plat ${activeBooking.plateNumber} sudah diverifikasi di palang. Booking slot ${activeBooking.slotId} tetap aktif.`);
     activeBooking = null;
   }
 }
