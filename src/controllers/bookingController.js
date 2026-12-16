@@ -99,10 +99,12 @@ exports.getBookingSlots = (req, res) => {
   expireExpiredBookings(req.app.get('socketio'));
 
   const data = parkingSlots
-    .filter(slot => slot.category === 'BOOKING')
     .map(slot => ({
       id: slot.id,
+      block: slot.block || slot.id[0],
       available: slot.status === 'KOSONG' && !slot.bookedPlate && !slot.currentPlate && !slot.activeTicketId,
+      occupied: slot.status === 'TERISI',
+      booked: Boolean(slot.bookedPlate),
       detected: Boolean(slot.bookingDetectedAt),
       expiresAt: slot.bookingExpiresAt
     }));
@@ -124,12 +126,12 @@ exports.createBooking = async (req, res) => {
     return res.status(400).json({ success: false, message: 'Format plat nomor tidak valid.' });
   }
 
-  const slot = parkingSlots.find(item => item.id === slotId && item.category === 'BOOKING');
+  const slot = parkingSlots.find(item => item.id === slotId);
   if (!slot) {
-    return res.status(404).json({ success: false, message: 'Slot booking tidak ditemukan.' });
+    return res.status(404).json({ success: false, message: 'Slot parkir tidak ditemukan.' });
   }
 
-  if (slot.status !== 'KOSONG' || slot.bookedPlate || slot.currentPlate) {
+  if (slot.status !== 'KOSONG' || slot.bookedPlate || slot.currentPlate || slot.activeTicketId) {
     return res.status(409).json({ success: false, message: 'Slot tersebut sudah tidak tersedia.' });
   }
 

@@ -3,32 +3,30 @@ const path = require('node:path');
 
 const databasePath = path.join(__dirname, 'parking-data.json');
 
-function createInitialDatabase() {
-  const createSlot = (id, category) => ({
+function createSlot(id) {
+  return {
     id,
-    category,
+    block: id[0],
+    category: 'REGULAR',
     status: 'KOSONG',
     bookedPlate: null,
     currentPlate: null,
     entryTime: null,
     activeTicketId: null,
-    ...(category === 'BOOKING' && {
-      bookingId: null,
-      bookingCreatedAt: null,
-      bookingExpiresAt: null,
-      bookingDetectedAt: null,
-      bookingStatus: null
-    })
-  });
+    bookingId: null,
+    bookingCreatedAt: null,
+    bookingExpiresAt: null,
+    bookingDetectedAt: null,
+    bookingStatus: null
+  };
+}
 
+function createInitialDatabase() {
   return {
     parkingSlots: [
-      createSlot('A1', 'REGULAR'),
-      createSlot('A2', 'REGULAR'),
-      createSlot('A3', 'REGULAR'),
-      createSlot('B1', 'BOOKING'),
-      createSlot('B2', 'BOOKING'),
-      createSlot('B3', 'BOOKING')
+      ...['A', 'B', 'C', 'D'].flatMap(block =>
+        [1, 2, 3].map(number => createSlot(`${block}${number}`))
+      )
     ],
     tickets: [],
     transactionLogs: [],
@@ -73,9 +71,41 @@ function readDatabase() {
   }
 
   database.tickets ||= [];
-  database.parkingSlots.forEach(slot => {
-    if (!Object.hasOwn(slot, 'activeTicketId')) slot.activeTicketId = null;
+  const expectedSlotIds = ['A', 'B', 'C', 'D'].flatMap(block =>
+    [1, 2, 3].map(number => `${block}${number}`)
+  );
+  const slotFields = [
+    'status',
+    'bookedPlate',
+    'currentPlate',
+    'entryTime',
+    'activeTicketId',
+    'bookingId',
+    'bookingCreatedAt',
+    'bookingExpiresAt',
+    'bookingDetectedAt',
+    'bookingStatus'
+  ];
+  const needsMigration = database.parkingSlots.length !== expectedSlotIds.length ||
+    expectedSlotIds.some(id => {
+      const slot = database.parkingSlots.find(item => item.id === id);
+      return !slot || slot.block !== id[0] || slot.category !== 'REGULAR' ||
+        slotFields.some(field => !Object.hasOwn(slot, field));
+    });
+  const existingSlots = new Map(database.parkingSlots.map(slot => [slot.id, slot]));
+  database.parkingSlots = expectedSlotIds.map(id => {
+    const block = id[0];
+    const slot = existingSlots.get(id) || createSlot(id);
+    slot.block = block;
+    slot.category = 'REGULAR';
+    for (const field of slotFields) {
+      if (!Object.hasOwn(slot, field)) {
+        slot[field] = field === 'status' ? 'KOSONG' : null;
+      }
+    }
+    return slot;
   });
+  if (needsMigration) writeDatabase(database);
   return database;
 }
 

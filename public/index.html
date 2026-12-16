@@ -8,15 +8,6 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Socket.io Client -->
   <script src="/socket.io/socket.io.js"></script>
-  <style>
-    @keyframes pulse-red {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
-    .animate-alarm {
-      animation: pulse-red 1s infinite;
-    }
-  </style>
 </head>
 <body class="bg-slate-900 text-slate-100 min-h-screen">
 
@@ -37,18 +28,6 @@
 
     <!-- COL 1 & 2: DENAH LAHAN PARKIR & NOTIFIKASI ALARM -->
     <section class="lg:col-span-2 space-y-6">
-
-      <!-- BANNER ALARM PERINGATAN (MISMATCH DETECTED) -->
-      <div id="alarm-banner" class="hidden bg-rose-950/80 border border-rose-600 p-4 rounded-xl flex items-center justify-between animate-alarm">
-        <div class="flex items-center gap-4">
-          <div class="text-3xl">🚨</div>
-          <div>
-            <h3 class="font-bold text-rose-200 text-lg">ALARM: Plat Tidak Sesuai Booking!</h3>
-            <p id="alarm-detail" class="text-sm text-rose-300">Slot A1 terdeteksi plat R 9999 XX (Harusnya: R 1234 AM)</p>
-          </div>
-        </div>
-        <button onclick="dismissAlarm()" class="bg-rose-800 hover:bg-rose-700 text-white text-xs px-3 py-2 rounded-lg font-semibold transition">Abaikan / Reset</button>
-      </div>
 
       <!-- DENAH KETERSEDIAAN SLOT PARKIR INTERAKTIF -->
       <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 shadow-lg">
@@ -96,7 +75,7 @@
 
     </section>
 
-    <!-- COL 3: PANEL SIMULATOR IOT & VISI KOMPUTER -->
+    <!-- COL 3: PANEL SIMULATOR IOT -->
     <section class="space-y-6">
 
       <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 shadow-lg space-y-5">
@@ -104,7 +83,7 @@
           <h2 class="text-lg font-semibold text-indigo-400 flex items-center gap-2">
             <span>🛠️</span> Panel Simulator Hardware
           </h2>
-          <p class="text-xs text-slate-400 mt-1">Gunakan panel ini untuk mensimulasikan input dari Palang Pintu, Sensor IR, dan ESP32-CAM Conveyor.</p>
+          <p class="text-xs text-slate-400 mt-1">Gunakan panel ini untuk mensimulasikan input dari palang pintu dan sensor IR.</p>
         </div>
 
         <!-- SIMULASI 1: PALANG PINTU & VISI KOMPUTER -->
@@ -115,7 +94,7 @@
             <input type="text" id="sim-gate-plate" value="R 1234 AM" class="w-full bg-slate-800 border border-slate-600 rounded px-3 py-1.5 text-sm text-white focus:outline-none focus:border-indigo-500">
           </div>
           <button onclick="simCheckGate()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs py-2 rounded font-semibold transition">
-            Scan Plat & Cek Akses Pintu
+            Periksa Plat & Cek Akses Palang
           </button>
           <div id="gate-result" class="text-xs p-2 rounded bg-slate-800 text-slate-300 hidden"></div>
         </div>
@@ -133,6 +112,12 @@
                 <option value="B1">Slot B1</option>
                 <option value="B2">Slot B2</option>
                 <option value="B3">Slot B3</option>
+                <option value="C1">Slot C1</option>
+                <option value="C2">Slot C2</option>
+                <option value="C3">Slot C3</option>
+                <option value="D1">Slot D1</option>
+                <option value="D2">Slot D2</option>
+                <option value="D3">Slot D3</option>
               </select>
             </div>
             <div>
@@ -146,31 +131,6 @@
           <button onclick="simUpdateIR()" class="w-full bg-slate-700 hover:bg-slate-600 text-white text-xs py-2 rounded font-semibold transition">
             Kirim Sinyal IR
           </button>
-        </div>
-
-        <!-- SIMULASI 3: ESP32-CAM CONVEYOR & VISI KOMPUTER -->
-        <div class="bg-slate-900/60 p-4 rounded-lg border border-slate-700/60 space-y-3">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">3. Kamera Slot Parkir</h3>
-          <div>
-            <label class="text-xs text-slate-400 block mb-1">Slot Tujuan Kamera:</label>
-            <select id="sim-cam-slot" class="w-full bg-slate-800 border border-slate-600 rounded px-2 py-1.5 text-sm text-white mb-2">
-              <option value="A1">Slot A1 (Reguler)</option>
-              <option value="A2">Slot A2 (Reguler)</option>
-              <option value="A3">Slot A3 (Reguler)</option>
-              <option value="B1">Slot B1 (Booking: R 1234 AM)</option>
-              <option value="B2">Slot B2 (Booking: B 9999 XYZ)</option>
-              <option value="B3">Slot B3 (Booking)</option>
-            </select>
-          </div>
-          <div>
-            <label class="text-xs text-slate-400 block mb-1">Hasil OCR Plat dari Visi Komputer:</label>
-            <input type="text" id="sim-cam-plate" value="R 9999 XX" class="w-full bg-slate-800 border border-slate-600 rounded px-3 py-1.5 text-sm text-white focus:outline-none focus:border-indigo-500">
-            <span class="text-[10px] text-slate-400 mt-1 block">Baris A mencatat kendaraan pada slot kosong; Baris B memverifikasi plat booking.</span>
-          </div>
-          <button onclick="simVerifyConveyor()" class="w-full bg-rose-600 hover:bg-rose-500 text-white text-xs py-2 rounded font-semibold transition">
-            Kamera Foto Plat & Verifikasi
-          </button>
-          <div id="slot-scan-result" class="text-xs p-2 rounded bg-slate-800 text-slate-300 hidden"></div>
         </div>
 
       </div>
