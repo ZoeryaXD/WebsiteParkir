@@ -40,19 +40,28 @@ function getActiveTicket(id) {
   return tickets.find(ticket => ticket.id === id && ticket.status === 'ACTIVE');
 }
 
-function completeTicket(ticket, slot, scannedAt = new Date()) {
+function completeTicket(ticket, slot, scannedAt = new Date(), totalCost) {
   if (!ticket || ticket.status !== 'ACTIVE') return null;
 
   const exitTime = scannedAt instanceof Date ? scannedAt : new Date(scannedAt);
-  const printedTime = Date.parse(ticket.printedAt);
-  if (!Number.isFinite(printedTime) || !Number.isFinite(exitTime.getTime()) || exitTime.getTime() < printedTime) {
+  const entryTime = new Date(slot.entryTime || ticket.printedAt);
+  if (!Number.isFinite(entryTime.getTime()) || !Number.isFinite(exitTime.getTime()) || exitTime.getTime() < entryTime.getTime()) {
     throw new Error('Waktu tiket tidak valid untuk menghitung durasi parkir.');
   }
 
-  const durationMinutes = Math.max(1, Math.ceil((exitTime.getTime() - printedTime) / 60000));
-  const hourlyRate = Number.parseInt(process.env.TARIF_PER_JAM || '3000', 10);
-  if (!Number.isFinite(hourlyRate) || hourlyRate < 0) {
-    throw new Error('TARIF_PER_JAM harus berupa angka nol atau lebih.');
+  const durationMinutes = Math.max(1, Math.ceil((exitTime.getTime() - entryTime.getTime()) / 60000));
+  let finalCost;
+  if (totalCost !== undefined) {
+    finalCost = totalCost;
+    if (!Number.isSafeInteger(finalCost) || finalCost < 0) {
+      throw new Error('Nominal biaya harus berupa bilangan bulat nol atau lebih.');
+    }
+  } else {
+    const hourlyRate = Number.parseInt(process.env.TARIF_PER_JAM || '3000', 10);
+    if (!Number.isFinite(hourlyRate) || hourlyRate < 0) {
+      throw new Error('TARIF_PER_JAM harus berupa angka nol atau lebih.');
+    }
+    finalCost = Math.ceil(durationMinutes / 60) * hourlyRate;
   }
 
   ticket.status = 'SCANNED';
@@ -71,10 +80,10 @@ function completeTicket(ticket, slot, scannedAt = new Date()) {
     ticketId: ticket.id,
     slotId: slot.id,
     plate: ticket.plateNumber || 'Anonim (Karcis)',
-    entryTime: ticket.printedAt,
+    entryTime: entryTime.toISOString(),
     exitTime: ticket.scannedAt,
     durationMinutes,
-    totalCost: Math.ceil(durationMinutes / 60) * hourlyRate
+    totalCost: finalCost
   };
   transactionLogs.unshift(log);
   saveDatabase();
@@ -95,40 +104,75 @@ exports.getTicketQrImage = async (req, res) => {
   return res.type('png').send(image);
 };
 
-exports.scanTicket = async (req, res) => {
-  const { qrContent } = req.body;
+function findTicketForQr(qrContent) {
   if (typeof qrContent !== 'string' || !qrContent.trim()) {
-    return res.status(400).json({ success: false, message: 'qrContent wajib diisi.' });
+    return { error: 'qrContent wajib diisi.', status: 400 };
   }
 
   let qrData;
   try {
     qrData = JSON.parse(qrContent);
   } catch {
-    return res.status(400).json({ success: false, message: 'Format QR tiket tidak valid.' });
+    return { error: 'Format QR tiket tidak valid.', status: 400 };
   }
 
   if (!qrData || typeof qrData !== 'object' || qrData.version !== 1 || typeof qrData.ticketId !== 'string') {
-    return res.status(400).json({ success: false, message: 'Data QR tiket tidak valid.' });
+    return { error: 'Data QR tiket tidak valid.', status: 400 };
   }
 
   const ticket = exports.getTicket(qrData.ticketId);
   if (!ticket || ticket.qrContent !== qrContent) {
-    return res.status(404).json({ success: false, message: 'Tiket tidak ditemukan atau QR tidak cocok.' });
+    return { error: 'Tiket tidak ditemukan atau QR tidak cocok.', status: 404 };
   }
   if (ticket.status !== 'ACTIVE') {
-    return res.status(409).json({ success: false, message: 'Tiket sudah pernah dipindai atau tidak aktif.' });
+    return { error: 'Tiket sudah pernah dipindai atau tidak aktif.', status: 409 };
   }
 
   const slot = parkingSlots.find(item => item.id === ticket.slotId);
   if (!slot || slot.activeTicketId !== ticket.id) {
-    return res.status(409).json({ success: false, message: 'Tiket tidak lagi terhubung ke sesi parkir aktif.' });
+    return { error: 'Tiket tidak lagi terhubung ke sesi parkir aktif.', status: 409 };
   }
   if (ticket.type === 'BOOKING' && !slot.bookingDetectedAt) {
-    return res.status(409).json({ success: false, message: 'Kendaraan booking belum terdeteksi masuk.' });
+    return { error: 'Kendaraan booking belum terdeteksi masuk.', status: 409 };
   }
 
-  const transaction = completeTicket(ticket, slot);
+  return { ticket, slot };
+}
+
+exports.lookupTicketQr = (req, res) => {
+  const result = findTicketForQr(req.body.qrContent);
+  if (result.error) {
+    return res.status(result.status).json({ success: false, message: result.error });
+  }
+
+  const { ticket, slot } = result;
+  return res.json({
+    success: true,
+    ticket: {
+      id: ticket.id,
+      type: ticket.type,
+      slotId: ticket.slotId,
+      plateNumber: ticket.plateNumber,
+      entryTime: slot.entryTime || ticket.printedAt
+    }
+  });
+};
+
+exports.scanTicket = async (req, res) => {
+  const { qrContent, totalCost } = req.body;
+  if (!Number.isSafeInteger(totalCost) || totalCost < 0) {
+    return res.status(400).json({
+      success: false,
+      message: 'totalCost wajib berupa nominal bilangan bulat nol atau lebih.'
+    });
+  }
+
+  const result = findTicketForQr(qrContent);
+  if (result.error) {
+    return res.status(result.status).json({ success: false, message: result.error });
+  }
+
+  const transaction = completeTicket(result.ticket, result.slot, new Date(), totalCost);
   const io = req.app.get('socketio');
   io.emit('TRANSACTION_COMPLETED', transaction);
   io.emit('SLOT_UPDATE', parkingSlots);

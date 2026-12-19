@@ -16,6 +16,7 @@ const io = new Server(server, { cors: { origin: '*' } });
 app.use(cors());
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
+app.use('/vendor/qr-scanner', express.static(path.join(__dirname, 'node_modules', 'qr-scanner')));
 
 app.set('socketio', io);
 bookingController.restoreBookingExpirationTimers(io);

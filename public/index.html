@@ -61,12 +61,13 @@
                 <th class="p-3">Plat Nomor</th>
                 <th class="p-3">Durasi</th>
                 <th class="p-3">Total Biaya</th>
+                <th class="p-3">Waktu Masuk</th>
                 <th class="p-3">Waktu Keluar</th>
               </tr>
             </thead>
             <tbody id="transaction-table" class="divide-y divide-slate-700">
               <tr class="text-slate-500 italic">
-                <td colspan="5" class="p-4 text-center">Belum ada transaksi parkir selesai.</td>
+                <td colspan="6" class="p-4 text-center">Belum ada transaksi parkir selesai.</td>
               </tr>
             </tbody>
           </table>
@@ -135,10 +136,42 @@
 
       </div>
 
+      <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 shadow-lg space-y-4">
+        <div>
+          <h2 class="text-lg font-semibold text-indigo-400">Scan QR & Pembayaran Keluar</h2>
+          <p class="text-xs text-slate-400 mt-1">Pindai QR tiket, tentukan nominal biaya, lalu simpan transaksi ke riwayat.</p>
+        </div>
+        <video id="qr-camera" class="hidden w-full rounded-lg bg-slate-950" playsinline aria-label="Kamera pemindai QR tiket"></video>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="start-qr-camera" type="button" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs py-2 rounded font-semibold">Buka kamera QR</button>
+          <button id="stop-qr-camera" type="button" class="bg-slate-700 hover:bg-slate-600 text-white text-xs py-2 rounded font-semibold" disabled>Matikan kamera</button>
+        </div>
+        <label for="qr-image-file" class="text-xs text-slate-400 block">Atau pilih gambar QR</label>
+        <input id="qr-image-file" type="file" accept="image/*" capture="environment" class="w-full text-xs text-slate-300 file:mr-3 file:rounded file:border-0 file:bg-slate-700 file:px-3 file:py-2 file:text-white">
+        <p class="text-[11px] text-slate-500">Gambar diproses di browser dan tidak diunggah.</p>
+        <p id="qr-scan-message" class="text-xs text-slate-300" role="status" aria-live="polite">Jika kamera tidak tersedia, pilih gambar QR atau tempel isi QR di bawah.</p>
+        <form id="qr-lookup-form" class="space-y-2">
+          <label for="qr-content" class="text-xs text-slate-400 block">Isi QR tiket</label>
+          <textarea id="qr-content" rows="3" required placeholder='{"version":1,"ticketId":"..."}' class="w-full bg-slate-900 border border-slate-600 rounded px-3 py-2 text-xs text-white focus:outline-none focus:border-indigo-500"></textarea>
+          <button id="lookup-qr-button" type="submit" class="w-full bg-slate-700 hover:bg-slate-600 text-white text-xs py-2 rounded font-semibold">Periksa tiket</button>
+        </form>
+        <form id="qr-payment-form" class="space-y-3" hidden>
+          <div class="rounded-lg bg-slate-900 p-3 text-xs space-y-1">
+            <p>Plat: <strong id="qr-ticket-plate" class="text-white"></strong></p>
+            <p>Slot: <strong id="qr-ticket-slot" class="text-white"></strong></p>
+            <p>Waktu masuk: <strong id="qr-ticket-entry" class="text-white"></strong></p>
+          </div>
+          <label for="qr-total-cost" class="text-xs text-slate-400 block">Nominal biaya parkir (Rp)</label>
+          <input id="qr-total-cost" type="number" min="0" step="1" required class="w-full bg-slate-900 border border-slate-600 rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-indigo-500" placeholder="Contoh: 5000">
+          <button id="complete-qr-payment" type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs py-2 rounded font-semibold">Simpan pembayaran & riwayat</button>
+        </form>
+      </div>
+
     </section>
 
   </main>
 
+  <script src="/vendor/qr-scanner/qr-scanner.umd.min.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>

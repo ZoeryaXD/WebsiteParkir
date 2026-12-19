@@ -125,7 +125,8 @@ function addTransactionRow(log) {
       <td class="p-3 font-mono text-slate-200">${log.plate}</td>
       <td class="p-3">${log.durationMinutes} Menit</td>
       <td class="p-3 text-emerald-400 font-semibold">Rp ${log.totalCost.toLocaleString('id-ID')}</td>
-      <td class="p-3 text-xs text-slate-400">${new Date(log.exitTime).toLocaleTimeString()}</td>
+      <td class="p-3 text-xs text-slate-400">${log.entryTime ? new Date(log.entryTime).toLocaleString('id-ID') : '-'}</td>
+      <td class="p-3 text-xs text-slate-400">${new Date(log.exitTime).toLocaleString('id-ID')}</td>
     </tr>
   `;
 
@@ -162,11 +163,23 @@ async function simCheckGate() {
 
   const data = await res.json();
   resultDiv.classList.remove('hidden');
-  resultDiv.innerHTML = `
-    <p><b>Status:</b> ${data.access}</p>
-    <p><b>Tipe:</b> ${data.type || '-'}</p>
-    <p>${data.message}</p>
-  `;
+  resultDiv.replaceChildren();
+  [
+    `Status: ${data.access || '-'}`,
+    `Tipe: ${data.type || '-'}`,
+    data.message || ''
+  ].forEach(text => {
+    const line = document.createElement('p');
+    line.textContent = text;
+    resultDiv.append(line);
+  });
+  if (data.ticket?.qrImageDataUrl) {
+    const qrImage = document.createElement('img');
+    qrImage.src = data.ticket.qrImageDataUrl;
+    qrImage.alt = 'QR tiket parkir';
+    qrImage.className = 'mx-auto mt-3 w-40 rounded bg-white p-2';
+    resultDiv.append(qrImage);
+  }
 }
 
 async function simUpdateIR() {
@@ -178,4 +191,149 @@ async function simUpdateIR() {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ slotId, status })
   });
+}
+
+const qrCamera = document.getElementById('qr-camera');
+const qrScanMessage = document.getElementById('qr-scan-message');
+const qrContentInput = document.getElementById('qr-content');
+const qrPaymentForm = document.getElementById('qr-payment-form');
+let qrScanner = null;
+let activeQrContent = null;
+
+document.getElementById('start-qr-camera').addEventListener('click', startQrCamera);
+document.getElementById('stop-qr-camera').addEventListener('click', stopQrCamera);
+document.getElementById('qr-image-file').addEventListener('change', scanQrImageFile);
+document.getElementById('qr-lookup-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  await lookupQrTicket(qrContentInput.value.trim());
+});
+qrPaymentForm.addEventListener('submit', submitQrPayment);
+window.addEventListener('beforeunload', stopQrCamera);
+
+async function startQrCamera() {
+  if (!navigator.mediaDevices?.getUserMedia) {
+    qrScanMessage.textContent = 'Kamera perlu akses melalui HTTPS atau localhost. Pilih gambar QR atau tempel isi QR sebagai alternatif.';
+    return;
+  }
+
+  if (!window.QrScanner) {
+    qrScanMessage.textContent = 'Modul pemindai QR tidak tersedia. Muat ulang halaman atau pilih gambar QR.';
+    return;
+  }
+
+  try {
+    qrScanner = new QrScanner(qrCamera, result => {
+      const qrContent = result.data;
+      stopQrCamera();
+      qrContentInput.value = qrContent;
+      lookupQrTicket(qrContent);
+    }, { preferredCamera: 'environment', returnDetailedScanResult: true });
+    qrCamera.classList.remove('hidden');
+    await qrScanner.start();
+    document.getElementById('start-qr-camera').disabled = true;
+    document.getElementById('stop-qr-camera').disabled = false;
+    qrScanMessage.textContent = 'Arahkan kamera ke QR tiket.';
+  } catch (error) {
+    stopQrCamera();
+    const detail = error && error.message ? error.message : String(error);
+    qrScanMessage.textContent = `Kamera tidak dapat dibuka. Izinkan akses kamera dan gunakan HTTPS atau localhost. Detail: ${detail}`;
+  }
+}
+
+function stopQrCamera() {
+  if (qrScanner) {
+    qrScanner.destroy();
+    qrScanner = null;
+  }
+  qrCamera.classList.add('hidden');
+  document.getElementById('start-qr-camera').disabled = false;
+  document.getElementById('stop-qr-camera').disabled = true;
+}
+
+async function scanQrImageFile(event) {
+  const [file] = event.target.files;
+  if (!file) return;
+
+  if (!window.QrScanner) {
+    qrScanMessage.textContent = 'Modul pemindai QR tidak tersedia. Muat ulang halaman.';
+    return;
+  }
+
+  stopQrCamera();
+  qrScanMessage.textContent = `Membaca QR dari ${file.name}...`;
+  try {
+    const scanResult = await QrScanner.scanImage(file, { returnDetailedScanResult: true });
+    const qrContent = scanResult.data;
+    qrContentInput.value = qrContent;
+    await lookupQrTicket(qrContent);
+  } catch (error) {
+    const detail = error && error.message ? error.message : String(error);
+    qrScanMessage.textContent = `QR tidak terbaca dari gambar. Pilih gambar yang lebih jelas dan pastikan QR terlihat utuh. Detail: ${detail}`;
+  } finally {
+    event.target.value = '';
+  }
+}
+
+async function lookupQrTicket(qrContent) {
+  if (!qrContent) {
+    qrScanMessage.textContent = 'Isi QR tiket wajib diisi.';
+    return;
+  }
+
+  activeQrContent = null;
+  qrPaymentForm.hidden = true;
+  const lookupButton = document.getElementById('lookup-qr-button');
+  lookupButton.disabled = true;
+  qrScanMessage.textContent = 'Memeriksa tiket...';
+  try {
+    const response = await fetch('/api/tickets/lookup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ qrContent })
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) throw new Error(result.message || 'Tiket tidak valid.');
+
+    activeQrContent = qrContent;
+    document.getElementById('qr-ticket-plate').textContent = result.ticket.plateNumber || 'Tidak tersedia';
+    document.getElementById('qr-ticket-slot').textContent = result.ticket.slotId;
+    document.getElementById('qr-ticket-entry').textContent = new Date(result.ticket.entryTime).toLocaleString('id-ID');
+    qrPaymentForm.hidden = false;
+    document.getElementById('qr-total-cost').focus();
+    qrScanMessage.textContent = 'Tiket valid. Masukkan nominal biaya parkir untuk menyimpan transaksi.';
+  } catch (error) {
+    qrScanMessage.textContent = error.message;
+  } finally {
+    lookupButton.disabled = false;
+  }
+}
+
+async function submitQrPayment(event) {
+  event.preventDefault();
+  if (!activeQrContent) return;
+
+  const submitButton = document.getElementById('complete-qr-payment');
+  submitButton.disabled = true;
+  try {
+    const response = await fetch('/api/tickets/scan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        qrContent: activeQrContent,
+        totalCost: Number(document.getElementById('qr-total-cost').value)
+      })
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) throw new Error(result.message || 'Transaksi tidak dapat disimpan.');
+
+    addTransactionRow(result.transaction);
+    qrPaymentForm.reset();
+    qrPaymentForm.hidden = true;
+    activeQrContent = null;
+    qrScanMessage.textContent = `Transaksi slot ${result.transaction.slotId} berhasil disimpan ke riwayat.`;
+  } catch (error) {
+    qrScanMessage.textContent = error.message;
+  } finally {
+    submitButton.disabled = false;
+  }
 }
