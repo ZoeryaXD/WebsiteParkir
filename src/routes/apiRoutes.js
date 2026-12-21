@@ -10,7 +10,6 @@ router.get('/slots', (req, res) => res.json({ success: true, data: parkingSlots 
 router.get('/transactions', (req, res) => res.json({ success: true, data: transactionLogs }));
 router.get('/alarms', (req, res) => res.json({ success: true, data: alarmLogs }));
 router.get('/tickets/:ticketId/qr.png', ticketController.getTicketQrImage);
-router.post('/tickets/lookup', ticketController.lookupTicketQr);
 router.get('/tickets/:ticketId', async (req, res) => {
   const ticket = ticketController.getTicket(req.params.ticketId);
   if (!ticket) return res.status(404).json({ success: false, message: 'Tiket tidak ditemukan.' });
