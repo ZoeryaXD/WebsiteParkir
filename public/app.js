@@ -64,15 +64,15 @@ function renderParkingGrid(slots) {
       cardBg = 'bg-rose-950/40 border-rose-600/50 text-rose-200';
       badgeBg = 'bg-rose-500/20 text-rose-300';
       statusText = 'TERISI';
-    } else if (slot.bookedPlate) {
-      cardBg = 'bg-amber-950/40 border-amber-600/50 text-amber-200';
-      badgeBg = 'bg-amber-500/20 text-amber-300';
-      statusText = 'BOOKED';
-    } else if (slot.currentPlate || slot.activeTicketId) {
-      cardBg = 'bg-sky-950/40 border-sky-600/50 text-sky-200';
-      badgeBg = 'bg-sky-500/20 text-sky-300';
-      statusText = 'MENUJU SLOT';
-    }
+} else if (slot.bookedPlate && !slot.bookingDetectedAt) {
+  cardBg = 'bg-amber-950/40 border-amber-600/50 text-amber-200';
+  badgeBg = 'bg-amber-500/20 text-amber-300';
+  statusText = 'BOOKED';
+} else if (slot.currentPlate || slot.activeTicketId || slot.bookedPlate) {
+  cardBg = 'bg-sky-950/40 border-sky-600/50 text-sky-200';
+  badgeBg = 'bg-sky-500/20 text-sky-300';
+  statusText = slot.bookedPlate ? 'BOOKED • MENUJU' : 'MENUJU SLOT';
+}
 
     const html = `
       <div class="border ${cardBg} rounded-xl p-4 flex flex-col justify-between h-36 relative transition-all">

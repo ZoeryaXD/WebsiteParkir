@@ -2,18 +2,20 @@ const mqtt = require('mqtt');
 const { parkingSlots, onSave } = require('../data/parkingDatabase');
 
 const TOPIC_SNAPSHOT = 'parkir/state/snapshot';
+const TOPIC_SUMMARY = 'parkir/state/summary';
 const TOPIC_ACCESS = 'parkir/pintu/akses';
 const TOPIC_VEHICLE = 'parkir/pintu/kendaraan';
 const NODE_TOPICS = ['A', 'B', 'C', 'D'].map(block => `parkir/node${block}/status`);
 
 let client = null;
+let lastSummary = null;
 
-// 0 = kosong bebas, 1 = terisi, 2 = booked (belum sampai di slot)
+// 0 = kosong bebas, 1 = terisi / sedang menuju slot, 2 = booked (belum sampai gerbang)
 function slotCode(slot) {
   if (slot.status === 'TERISI') return 1;
-  if (slot.bookedPlate) return 2;
-  // Sudah diberi karcis tapi belum sampai slot: jangan dihitung kosong
-  if (slot.currentPlate || slot.activeTicketId) return 1;
+  if (slot.bookedPlate && !slot.bookingDetectedAt) return 2;
+  // Sudah diberi karcis atau booking sudah lolos palang tapi belum sampai slot
+  if (slot.currentPlate || slot.activeTicketId || slot.bookedPlate) return 1;
   return 0;
 }
 
@@ -37,9 +39,10 @@ function publishSnapshot() {
 function publishAccess(payload) {
   if (!client?.connected) {
     console.warn('MQTT offline, perintah palang tidak dikirim:', JSON.stringify(payload));
-    return;
+    return false;
   }
   client.publish(TOPIC_ACCESS, JSON.stringify(payload), { qos: 0, retain: false });
+  return true;
 }
 
 function handleNodeStatus(topic, data, io) {
@@ -58,12 +61,12 @@ function handleNodeStatus(topic, data, io) {
 }
 
 function start(io) {
-  const url = process.env.MQTT_URL || 'mqtt://localhost:1883';
+  const url = process.env.MQTT_URL || 'mqtt://127.0.0.1:1883';
   client = mqtt.connect(url, { reconnectPeriod: 2000, queueQoSZero: false });
 
   client.on('connect', () => {
     console.log(`MQTT tersambung ke ${url}`);
-    client.subscribe([...NODE_TOPICS, TOPIC_VEHICLE], { qos: 1 });
+    client.subscribe([...NODE_TOPICS, TOPIC_VEHICLE, TOPIC_SUMMARY], { qos: 1 });
     publishSnapshot();
   });
   client.on('error', error => console.error('MQTT error:', error.code || error.message));
@@ -79,6 +82,17 @@ function start(io) {
         }
         return;
       }
+      if (topic === TOPIC_SUMMARY) {
+        lastSummary = data;
+        const snap = buildSnapshot();
+        if (Number.isInteger(data?.avail) && data.avail !== snap.avail) {
+          console.warn(
+            `[SYNC] Selisih avail! SistemPusat=${data.avail}, Web=${snap.avail} (cek salah slot / node unknown / timeout in_transit)`
+          );
+        }
+        io.emit('SUMMARY_UPDATE', data);
+        return;
+      }
       handleNodeStatus(topic, data, io);
     } catch (error) {
       console.error(`MQTT ${topic}: pesan gagal diproses:`, error.message);
@@ -90,5 +104,7 @@ function start(io) {
 
 exports.start = start;
 exports.buildSnapshot = buildSnapshot;
+exports.isConnected = () => Boolean(client?.connected);
+exports.getLastSummary = () => lastSummary;
 exports.publishGateOpen = (tipe, slot) => publishAccess({ aksi: 'BUKA', tipe, slot });
 exports.publishGateDenied = alasan => publishAccess({ aksi: 'TOLAK', alasan });
