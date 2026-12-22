@@ -1,6 +1,7 @@
 const { parkingSlots, saveDatabase } = require('../data/parkingDatabase');
 const bookingController = require('./bookingController');
 const ticketController = require('./ticketController');
+const mqttService = require('../services/mqttService');
 
 exports.checkGateAccess = async (req, res) => {
   const { plateNumber } = req.body;
@@ -25,6 +26,7 @@ exports.checkGateAccess = async (req, res) => {
 
   if (bookedSlot) {
     if (bookedSlot.status !== 'KOSONG' || bookedSlot.bookingDetectedAt) {
+      mqttService.publishGateDenied('BOOKING_TIDAK_VALID');
       return res.status(409).json({
         success: false,
         access: 'DENIED',
@@ -37,15 +39,16 @@ exports.checkGateAccess = async (req, res) => {
 
     const bookingTicket = ticketController.getTicketByBookingId(bookedSlot.bookingId);
     if (!bookingTicket || bookingTicket.status !== 'ACTIVE') {
+      mqttService.publishGateDenied('BOOKING_TIDAK_VALID');
       return res.status(409).json({ success: false, message: 'Tiket booking tidak aktif.' });
     }
 
     bookingController.markBookingDetected(bookedSlot, 'GATE', io);
-    bookedSlot.status = 'TERISI';
     bookedSlot.currentPlate = bookedSlot.bookedPlate;
     bookedSlot.entryTime = new Date();
     saveDatabase();
     io.emit('SLOT_UPDATE', parkingSlots);
+    mqttService.publishGateOpen('BOOKING', bookedSlot.id);
     return res.json({
       success: true,
       access: 'GRANTED',
@@ -62,6 +65,7 @@ exports.checkGateAccess = async (req, res) => {
 
   const allocatedSlot = availableSlots[0];
   if (!allocatedSlot) {
+    mqttService.publishGateDenied('PENUH');
     return res.status(409).json({
       success: false,
       access: 'DENIED',
@@ -77,12 +81,12 @@ exports.checkGateAccess = async (req, res) => {
     slot: allocatedSlot,
     plateNumber: plateNumber.trim().toUpperCase()
   });
-  allocatedSlot.status = 'TERISI';
   allocatedSlot.currentPlate = ticket.plateNumber;
   allocatedSlot.entryTime = new Date(ticket.printedAt);
   const ticketPresentation = await ticketController.createTicketPresentation(ticket);
   saveDatabase();
   io.emit('SLOT_UPDATE', parkingSlots);
+  mqttService.publishGateOpen('TIKET', allocatedSlot.id);
 
   return res.json({
     success: true,

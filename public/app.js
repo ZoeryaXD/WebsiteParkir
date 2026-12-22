@@ -68,6 +68,10 @@ function renderParkingGrid(slots) {
       cardBg = 'bg-amber-950/40 border-amber-600/50 text-amber-200';
       badgeBg = 'bg-amber-500/20 text-amber-300';
       statusText = 'BOOKED';
+    } else if (slot.currentPlate || slot.activeTicketId) {
+      cardBg = 'bg-sky-950/40 border-sky-600/50 text-sky-200';
+      badgeBg = 'bg-sky-500/20 text-sky-300';
+      statusText = 'MENUJU SLOT';
     }
 
     const html = `

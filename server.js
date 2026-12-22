@@ -8,6 +8,7 @@ const cors = require('cors');
 const apiRoutes = require('./src/routes/apiRoutes');
 const { parkingSlots } = require('./src/data/parkingDatabase');
 const bookingController = require('./src/controllers/bookingController');
+const mqttService = require('./src/services/mqttService');
 
 const app = express();
 const server = http.createServer(app);
@@ -19,6 +20,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.set('socketio', io);
 bookingController.restoreBookingExpirationTimers(io);
+mqttService.start(io);
 
 // Mounting Routes
 app.use('/api', apiRoutes);
