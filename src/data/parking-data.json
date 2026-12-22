@@ -19,10 +19,10 @@
       "id": "A2",
       "block": "A",
       "category": "REGULAR",
-      "status": "TERISI",
+      "status": "KOSONG",
       "bookedPlate": null,
       "currentPlate": null,
-      "entryTime": "2026-12-16T08:30:01.990Z",
+      "entryTime": null,
       "activeTicketId": null,
       "bookingId": null,
       "bookingCreatedAt": null,
@@ -124,10 +124,10 @@
       "id": "C3",
       "block": "C",
       "category": "REGULAR",
-      "status": "KOSONG",
+      "status": "TERISI",
       "bookedPlate": null,
       "currentPlate": null,
-      "entryTime": null,
+      "entryTime": "2026-12-22T10:53:53.661Z",
       "activeTicketId": null,
       "bookingId": null,
       "bookingCreatedAt": null,
@@ -154,10 +154,10 @@
       "id": "D2",
       "block": "D",
       "category": "REGULAR",
-      "status": "KOSONG",
+      "status": "TERISI",
       "bookedPlate": null,
       "currentPlate": null,
-      "entryTime": null,
+      "entryTime": "2026-12-22T10:55:50.208Z",
       "activeTicketId": null,
       "bookingId": null,
       "bookingCreatedAt": null,
@@ -182,6 +182,17 @@
     }
   ],
   "tickets": [
+    {
+      "id": "5ecec84e-c924-46d0-a430-a8c40efb5297",
+      "type": "BOOKING",
+      "slotId": "B1",
+      "plateNumber": "R 4234 AAC",
+      "bookingId": "09540773-244c-422f-af95-d72db6af1d15",
+      "printedAt": "2026-12-22T07:42:01.459Z",
+      "qrContent": "{\"version\":1,\"ticketId\":\"5ecec84e-c924-46d0-a430-a8c40efb5297\",\"printedAt\":\"2026-12-22T07:42:01.459Z\",\"type\":\"BOOKING\"}",
+      "status": "EXPIRED",
+      "scannedAt": null
+    },
     {
       "id": "00c519c3-7720-4d59-80f0-1925bee9399c",
       "type": "BOOKING",
@@ -217,6 +228,3255 @@
     }
   ],
   "transactionLogs": [
+    {
+      "id": "4af8e76d-a977-49ad-b959-1667c4a8c298",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:58:39.256Z",
+      "exitTime": "2026-12-22T10:58:41.530Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "130c7c33-23d2-4b31-918f-652c214ee075",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:58:33.897Z",
+      "exitTime": "2026-12-22T10:58:37.769Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ba440ed9-fa6e-4af8-a940-11eb31e0981b",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:57:45.008Z",
+      "exitTime": "2026-12-22T10:57:57.585Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f9520518-50cc-45c1-b68c-213d26fd2bab",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:57:11.628Z",
+      "exitTime": "2026-12-22T10:57:57.544Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1d615142-8d1e-4cab-8d38-407125533269",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:57:11.429Z",
+      "exitTime": "2026-12-22T10:57:45.339Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "20f93dbb-5a85-4d68-a313-6bc1462138e9",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:57:35.342Z",
+      "exitTime": "2026-12-22T10:57:36.430Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6f955281-22e8-422a-9233-82baf6b529b2",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:56:09.561Z",
+      "exitTime": "2026-12-22T10:56:41.081Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0fe6d1c3-cc72-4c5b-9507-dbc20e52197d",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:56:29.138Z",
+      "exitTime": "2026-12-22T10:56:33.614Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "699c18ed-b23c-48f0-a903-004b91db849a",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:55:55.392Z",
+      "exitTime": "2026-12-22T10:55:57.195Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e4b174ca-6cd9-4f0c-9565-51e0eefd66e2",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:58.269Z",
+      "exitTime": "2026-12-22T10:55:50.181Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "93357a5f-995f-4082-a73d-f896a0c89391",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:55:40.166Z",
+      "exitTime": "2026-12-22T10:55:49.918Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "47dcad69-c8f5-4016-85f0-71934f702746",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:55:08.041Z",
+      "exitTime": "2026-12-22T10:55:47.071Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e00cdf82-e874-408a-895f-940d5c718124",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:59.540Z",
+      "exitTime": "2026-12-22T10:55:46.891Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d34bcb77-eb7e-41ed-b68d-f9131ec02257",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:55:23.933Z",
+      "exitTime": "2026-12-22T10:55:46.699Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c4975986-c78f-4527-9b3b-858ac573fe77",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:58.443Z",
+      "exitTime": "2026-12-22T10:55:32.046Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "efa98445-e1d1-45a6-8f8c-b93e71d95595",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:59.619Z",
+      "exitTime": "2026-12-22T10:55:18.273Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "29d73ce5-a9df-416d-87d9-57ed812d7cb4",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:37.976Z",
+      "exitTime": "2026-12-22T10:55:07.702Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f6493857-0eba-40de-a7ce-1d6b5c10537e",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:26.955Z",
+      "exitTime": "2026-12-22T10:54:35.330Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e51dc3aa-5d8b-4c5e-9765-b26128c7f356",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:27.017Z",
+      "exitTime": "2026-12-22T10:54:35.049Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8448d4c0-a3e9-43de-994b-614a37610301",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:31.146Z",
+      "exitTime": "2026-12-22T10:54:34.524Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5498b358-bb82-4e6a-8147-49e97ff10895",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:54:26.104Z",
+      "exitTime": "2026-12-22T10:54:33.265Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "24b7d7d2-a72e-43a9-a3bb-4f537c2153d6",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:56.193Z",
+      "exitTime": "2026-12-22T10:54:07.686Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d609ee66-2a6c-499a-9b66-ba3ce7a9ea30",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:55.891Z",
+      "exitTime": "2026-12-22T10:54:06.030Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cdc0f66c-5081-4bc5-9cfc-2b80d39584a2",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:55.847Z",
+      "exitTime": "2026-12-22T10:54:05.908Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e272af84-e1e3-4f20-afd0-e25a4917eb06",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:55.897Z",
+      "exitTime": "2026-12-22T10:54:05.902Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9a3138cf-0211-4a96-b681-e1f40587fe84",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:56.021Z",
+      "exitTime": "2026-12-22T10:54:05.825Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0bc731e5-682b-4e24-9a57-2f697322d567",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:56.160Z",
+      "exitTime": "2026-12-22T10:54:05.770Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "361372c3-fd52-4ef9-a4ff-1b03beba11da",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:56.659Z",
+      "exitTime": "2026-12-22T10:54:05.631Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "642f9a7a-409a-4a5f-bc92-b6ea2fbcb031",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:56.830Z",
+      "exitTime": "2026-12-22T10:54:05.587Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4d1bfc26-6775-4e21-9228-0ef74432f13d",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:22.895Z",
+      "exitTime": "2026-12-22T10:53:57.189Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "037ab3f0-ec0d-430d-8425-a4892fefbbed",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:38.347Z",
+      "exitTime": "2026-12-22T10:53:49.545Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b78c3ee2-bacb-4b4e-9490-dc725faa2f30",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:46.395Z",
+      "exitTime": "2026-12-22T10:53:48.758Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a46daafd-0fdc-47db-b886-d68729c1eae3",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:41.369Z",
+      "exitTime": "2026-12-22T10:53:45.470Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "50ebd031-0e0f-46ef-997b-e69bcbabff06",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:41.955Z",
+      "exitTime": "2026-12-22T10:53:44.990Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cae41016-d0f6-449a-afd7-273240b1a0b1",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:31.031Z",
+      "exitTime": "2026-12-22T10:53:39.898Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5b2af1be-1e15-4bad-aad5-a1dcbe4a86d3",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:15.482Z",
+      "exitTime": "2026-12-22T10:53:22.224Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "fde4d9bd-26a9-4a92-b843-5e4d75f686d3",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:12.604Z",
+      "exitTime": "2026-12-22T10:53:15.946Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cd15baf9-ea89-4cdc-904d-910c32a62967",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:53:00.549Z",
+      "exitTime": "2026-12-22T10:53:02.591Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "de6d283f-c951-458d-a656-ad630a6fcb99",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:34.892Z",
+      "exitTime": "2026-12-22T10:52:50.325Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "32a2ac92-c413-4a7b-b912-97567d0d2da4",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:39.038Z",
+      "exitTime": "2026-12-22T10:52:47.212Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c235856c-85e4-4c08-80b3-5a269631eb64",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:37.054Z",
+      "exitTime": "2026-12-22T10:52:42.559Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6dabef8a-3e72-4513-a471-67b46d54e8ad",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:38.682Z",
+      "exitTime": "2026-12-22T10:52:42.477Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "667f80c4-64cd-4ed8-a088-c74292bd3ec2",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:21.263Z",
+      "exitTime": "2026-12-22T10:52:25.510Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "16c13f0a-af5c-4bf1-95f7-c44866a6deda",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:51:35.331Z",
+      "exitTime": "2026-12-22T10:52:19.618Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "22248738-9fda-4b96-9a91-3eb489c01fc8",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:52:01.742Z",
+      "exitTime": "2026-12-22T10:52:04.945Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "2169da63-6d19-4391-bee6-823a19185f7d",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:51:25.878Z",
+      "exitTime": "2026-12-22T10:51:28.390Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "21fcc29b-26bf-49d0-abd1-71631ec68f9d",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:51:12.515Z",
+      "exitTime": "2026-12-22T10:51:14.441Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9a4dcde9-bbe6-4cbb-94f9-9545ba5d363e",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:51:06.055Z",
+      "exitTime": "2026-12-22T10:51:08.394Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "fa1da0de-ca10-428b-b916-42ca350e33df",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:51:00.929Z",
+      "exitTime": "2026-12-22T10:51:02.540Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7c0c1b33-dc6a-45f6-a77b-6fd4e88585b6",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:52.878Z",
+      "exitTime": "2026-12-22T10:50:57.966Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c5b16dfb-8709-47c5-9eee-cc56f0e8d9e2",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:49.058Z",
+      "exitTime": "2026-12-22T10:50:51.090Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "95444dcf-05dc-4915-be3d-d9180531dcbc",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:48.854Z",
+      "exitTime": "2026-12-22T10:50:51.032Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0f0a5766-ee08-418d-8a4e-c97bb78bd8fd",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:42.734Z",
+      "exitTime": "2026-12-22T10:50:48.963Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f307aa71-20ec-4060-9906-c7be8515b119",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:35.274Z",
+      "exitTime": "2026-12-22T10:50:48.256Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "decf73b4-345e-42a2-a43b-ade7e29b9c1e",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:41.567Z",
+      "exitTime": "2026-12-22T10:50:46.145Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5a916f45-5bb4-4075-a594-a0624bff4b4c",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:41.714Z",
+      "exitTime": "2026-12-22T10:50:46.139Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7fffbb97-31e5-4e5c-a265-8d1ab5302d27",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:42.098Z",
+      "exitTime": "2026-12-22T10:50:45.760Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d308d870-241e-47e0-9a04-fe19d176c1d4",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:35.018Z",
+      "exitTime": "2026-12-22T10:50:39.330Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4bd27b0b-3c58-4016-8cde-b892c5ef22fc",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:30.170Z",
+      "exitTime": "2026-12-22T10:50:33.032Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "98d3d75a-c541-4752-8386-c3c75388872a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:27.776Z",
+      "exitTime": "2026-12-22T10:50:31.859Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f91a7695-7178-4185-8c85-d6e0a40aad19",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:50:26.150Z",
+      "exitTime": "2026-12-22T10:50:28.231Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8a42561c-8996-420e-9070-83e9fa4d5945",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.239Z",
+      "exitTime": "2026-12-22T10:50:24.559Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "200c34ec-9c89-4664-a99a-928e4fdb815f",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.020Z",
+      "exitTime": "2026-12-22T10:50:20.653Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "dcd0ff88-3349-49c1-aaf8-9c33700381e0",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.341Z",
+      "exitTime": "2026-12-22T10:50:20.648Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "963d0e69-e96f-4cf0-96b3-69f84321a65e",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.675Z",
+      "exitTime": "2026-12-22T10:50:20.585Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c81643d8-af81-4c0d-801f-7bba9ede7e4d",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:27.607Z",
+      "exitTime": "2026-12-22T10:50:20.579Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1ec69bf6-b277-4159-87f3-11b492347a9a",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.327Z",
+      "exitTime": "2026-12-22T10:50:20.557Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5ad49f90-a521-4bf5-9067-47e5c4a6ac27",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:29.616Z",
+      "exitTime": "2026-12-22T10:50:20.176Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "30239363-87ae-405c-8270-f1c430346ac5",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:35.429Z",
+      "exitTime": "2026-12-22T10:50:20.166Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f17218d1-f97f-4e2c-a73c-143ed1702a19",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:35.729Z",
+      "exitTime": "2026-12-22T10:50:20.160Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f38979e7-0a9e-4ea5-9083-78e43bae719e",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:43.893Z",
+      "exitTime": "2026-12-22T10:50:19.110Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0236523e-e7e9-44b7-80aa-6aa1da707c87",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:07.705Z",
+      "exitTime": "2026-12-22T10:49:38.060Z",
+      "durationMinutes": 13,
+      "totalCost": 3000
+    },
+    {
+      "id": "a5d31428-7013-4602-a8cb-dacd31e261e0",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:30.192Z",
+      "exitTime": "2026-12-22T10:49:35.844Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3227f9b3-5fc3-44a1-a2fe-e5fd29f1c00d",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:28.929Z",
+      "exitTime": "2026-12-22T10:49:35.724Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d6cca9f5-fc82-404a-8e6f-7bc8f894fb38",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:49:03.104Z",
+      "exitTime": "2026-12-22T10:49:05.939Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0dc9b295-8a2f-4afd-a8e5-b2d332f4f036",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.263Z",
+      "exitTime": "2026-12-22T10:48:50.258Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4a890d74-ee2c-4064-927c-f43a87788389",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:02.230Z",
+      "exitTime": "2026-12-22T10:48:50.253Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e65690ae-64c1-49f9-90ff-3eba73781f41",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.578Z",
+      "exitTime": "2026-12-22T10:48:49.743Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "979327eb-7c9e-46e9-ab39-380d06a19d9d",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.742Z",
+      "exitTime": "2026-12-22T10:48:49.737Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "30b91a1c-7c1e-449e-912a-9a0487c171d2",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:47:57.974Z",
+      "exitTime": "2026-12-22T10:48:49.273Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "77d6c0d6-d02d-4693-939f-507196a1afa7",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.990Z",
+      "exitTime": "2026-12-22T10:48:49.267Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b4fbf4fc-a208-4fd4-bdfc-bb4bb666b742",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.922Z",
+      "exitTime": "2026-12-22T10:48:49.260Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "dea8374d-aa04-4418-8d2c-368272bb7433",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:01.801Z",
+      "exitTime": "2026-12-22T10:48:48.729Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e1279476-ba65-4d6b-b19d-6ae32bb27ae7",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:48:02.099Z",
+      "exitTime": "2026-12-22T10:48:48.724Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0f75aa7e-bbd4-431d-bb53-a030376d9b5d",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:43.426Z",
+      "exitTime": "2026-12-22T10:47:57.866Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "a01c1093-0ef1-4c42-8179-a0c20d870ba4",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:43:13.663Z",
+      "exitTime": "2026-12-22T10:47:57.724Z",
+      "durationMinutes": 5,
+      "totalCost": 3000
+    },
+    {
+      "id": "94d0a35a-0430-40f3-bea2-fae070e01267",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:04.921Z",
+      "exitTime": "2026-12-22T10:47:57.540Z",
+      "durationMinutes": 11,
+      "totalCost": 3000
+    },
+    {
+      "id": "38e84c97-2b2c-40a0-be2c-48692fdab707",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:43.257Z",
+      "exitTime": "2026-12-22T10:47:55.886Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "88f36283-fc25-402e-ba93-38364da64956",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:08.931Z",
+      "exitTime": "2026-12-22T10:47:55.728Z",
+      "durationMinutes": 11,
+      "totalCost": 3000
+    },
+    {
+      "id": "3d22b1ad-f57c-4669-9dcd-0e1f8daa675c",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:02.253Z",
+      "exitTime": "2026-12-22T10:47:55.551Z",
+      "durationMinutes": 11,
+      "totalCost": 3000
+    },
+    {
+      "id": "19400710-1c3d-42cf-9919-147a5feb246b",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:43.266Z",
+      "exitTime": "2026-12-22T10:47:55.415Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "6f6d5286-e916-498c-a7df-283d5cc70a98",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:44.135Z",
+      "exitTime": "2026-12-22T10:47:51.297Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "7d8f0d11-7331-40b8-a94a-ee13a5557522",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:44.142Z",
+      "exitTime": "2026-12-22T10:47:46.997Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "6632cf33-6070-4184-96ae-ce258cfed9cc",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:44.128Z",
+      "exitTime": "2026-12-22T10:47:46.984Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "a8893756-0955-4013-8546-bee04779998d",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:44.158Z",
+      "exitTime": "2026-12-22T10:47:46.577Z",
+      "durationMinutes": 10,
+      "totalCost": 3000
+    },
+    {
+      "id": "f930748c-5962-4c00-bb41-10a1dd41358a",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:43.347Z",
+      "exitTime": "2026-12-22T10:43:02.193Z",
+      "durationMinutes": 5,
+      "totalCost": 3000
+    },
+    {
+      "id": "2ae5ce3b-404d-4ce5-b676-781048190ee6",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:04.879Z",
+      "exitTime": "2026-12-22T10:38:41.710Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "c2a6da84-0757-465b-a7ca-a76a6f43a7a6",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:05.429Z",
+      "exitTime": "2026-12-22T10:38:41.687Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "813d6df6-f302-4893-b710-649b4c92f0d5",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:38.798Z",
+      "exitTime": "2026-12-22T10:38:41.396Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3fa6abdd-ca30-4d1d-9094-1171ab5c48a1",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:38:38.943Z",
+      "exitTime": "2026-12-22T10:38:41.290Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "dc36fae6-06c8-489b-b704-14791959ca98",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:05.384Z",
+      "exitTime": "2026-12-22T10:38:35.869Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "fbdd3c0a-c56c-46a2-b1ec-867a48b6668d",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:08.926Z",
+      "exitTime": "2026-12-22T10:38:35.753Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "ff761af3-941b-4c55-a9ff-e409b5b28f94",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:07.710Z",
+      "exitTime": "2026-12-22T10:38:35.629Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "db11b71d-988f-4e3d-89e4-7606a1dac649",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:07.087Z",
+      "exitTime": "2026-12-22T10:38:35.519Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "5d79e2f3-c398-40d9-ba12-4ccdef63d3fb",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:07.654Z",
+      "exitTime": "2026-12-22T10:38:35.365Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "157bf841-51a4-4f94-ab48-9b2407df54d2",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:37:08.591Z",
+      "exitTime": "2026-12-22T10:38:35.331Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "70e4cc0a-2632-4cd2-bb14-9417ac02976f",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:36:37.653Z",
+      "exitTime": "2026-12-22T10:36:57.457Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8c2204b0-2ac9-40cf-a909-37331415ce72",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:36:28.580Z",
+      "exitTime": "2026-12-22T10:36:32.243Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b1555052-cdcb-4c2b-adaf-29175d045fa1",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:36:02.000Z",
+      "exitTime": "2026-12-22T10:36:17.416Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5cc4de7d-40b9-4328-a0aa-8132c828f262",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:22.594Z",
+      "exitTime": "2026-12-22T10:35:37.770Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "aa4b1706-7625-49e0-8d03-48b0efcfa0d8",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:26.350Z",
+      "exitTime": "2026-12-22T10:35:35.852Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "413a1041-9f8d-4760-953a-885200ab4662",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:05.902Z",
+      "exitTime": "2026-12-22T10:35:20.037Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "660b52fb-f1eb-477a-86e7-c8a104f4ef79",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:33:46.285Z",
+      "exitTime": "2026-12-22T10:35:18.615Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "2f6cbf61-f80a-4a87-9908-feae00832994",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:31:59.603Z",
+      "exitTime": "2026-12-22T10:35:18.608Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "8cb323a9-be74-42c9-b16f-ee8ca72d9647",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:04.883Z",
+      "exitTime": "2026-12-22T10:35:18.353Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "824734b0-b048-4c74-aae0-df231f78090d",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:05.953Z",
+      "exitTime": "2026-12-22T10:35:18.148Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5d107da7-21d0-44d9-957a-835bb26ebcb0",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:06.019Z",
+      "exitTime": "2026-12-22T10:35:18.144Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8a61bf1e-2cce-47c0-84c0-dffbae581c01",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:06.261Z",
+      "exitTime": "2026-12-22T10:35:17.841Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "12e1a077-02bb-471b-b8fe-507aaec8aa81",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:06.012Z",
+      "exitTime": "2026-12-22T10:35:17.754Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "31fa93c0-bf45-4430-b7de-da626dde9619",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:06.950Z",
+      "exitTime": "2026-12-22T10:35:17.716Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f64800b7-284e-4834-a7bf-bc4b74c57b11",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:35:02.562Z",
+      "exitTime": "2026-12-22T10:35:04.889Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b3d2c9bb-1354-4329-a192-775cb27482d8",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:55.886Z",
+      "exitTime": "2026-12-22T10:35:03.228Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "afb4b339-6079-4043-bfd3-0d06c10b27bc",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:33:57.973Z",
+      "exitTime": "2026-12-22T10:34:52.835Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6d5c7a60-ad21-46c3-9285-4ef27900b779",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:26.327Z",
+      "exitTime": "2026-12-22T10:34:35.257Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8d408a9c-67fa-4165-a639-ff6ccfb0eac3",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:16.766Z",
+      "exitTime": "2026-12-22T10:34:32.698Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cffdb0d2-c4bf-4518-8032-e7f4838929f9",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:26.222Z",
+      "exitTime": "2026-12-22T10:34:32.690Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3e1ceff3-7acb-40db-a1b7-4fa4f5260575",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:26.553Z",
+      "exitTime": "2026-12-22T10:34:32.651Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5aa1d965-e719-40e5-8a8c-4f15d01fd09c",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:26.609Z",
+      "exitTime": "2026-12-22T10:34:32.571Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1940cfbc-2168-4b7f-ae7a-c3f32325ad9e",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:26.457Z",
+      "exitTime": "2026-12-22T10:34:32.250Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a0e503e5-64fa-4729-ba33-61b4d58e0aa0",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:34:19.033Z",
+      "exitTime": "2026-12-22T10:34:21.797Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9f254d8b-d707-4ade-af73-bbb55273498b",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:31:53.189Z",
+      "exitTime": "2026-12-22T10:34:10.071Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "c3a6e546-da71-4716-acb6-71fe7dc295c0",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:33:29.068Z",
+      "exitTime": "2026-12-22T10:33:31.584Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e53379c7-77da-43d0-b230-823b22c4d83f",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:33:07.990Z",
+      "exitTime": "2026-12-22T10:33:20.042Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "125c83a8-2692-4a21-a284-6346a8f37bff",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:32:52.585Z",
+      "exitTime": "2026-12-22T10:33:08.101Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a02b5e49-f3e3-43b6-aafe-5981ec68215c",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:31:49.216Z",
+      "exitTime": "2026-12-22T10:31:56.206Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c43b3d28-6e38-4bdb-aa50-779ca0c69860",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:31:10.561Z",
+      "exitTime": "2026-12-22T10:31:12.562Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bcf67c5b-f1f6-4f65-89cb-b90cbde396fe",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:31:06.242Z",
+      "exitTime": "2026-12-22T10:31:08.134Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "81073b5b-b737-4d72-b759-cfb3a80f47e0",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:29:22.897Z",
+      "exitTime": "2026-12-22T10:31:04.122Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "e65f4666-c166-4a09-85c6-21ee240f1d2e",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:03.492Z",
+      "exitTime": "2026-12-22T10:29:00.906Z",
+      "durationMinutes": 69,
+      "totalCost": 6000
+    },
+    {
+      "id": "3f01d189-d684-4642-8c38-d670fa333426",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:28:07.811Z",
+      "exitTime": "2026-12-22T10:28:58.167Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e47e04b7-3ec9-416a-844c-942f661f4dcb",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:28:22.517Z",
+      "exitTime": "2026-12-22T10:28:24.383Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "2b4bc725-4247-423c-9519-74acdbad06c3",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:28:12.017Z",
+      "exitTime": "2026-12-22T10:28:20.952Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "662bcb58-079d-487c-9398-4a2a58c8b15e",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:40.087Z",
+      "exitTime": "2026-12-22T10:28:05.721Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "6722aa06-bb82-430c-a6f1-169a35c09a98",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:27:54.432Z",
+      "exitTime": "2026-12-22T10:27:57.625Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f396ae1b-c8bf-479d-b708-85f3c6175b58",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:26:50.250Z",
+      "exitTime": "2026-12-22T10:27:48.505Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a3a5908e-f205-4a41-8286-9a1fc05f9ba4",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:27:25.240Z",
+      "exitTime": "2026-12-22T10:27:48.304Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3a33fcf3-0bd5-4e41-92fe-aca902b470fa",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:27:15.000Z",
+      "exitTime": "2026-12-22T10:27:19.493Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "29121a93-ee43-43b1-9ae4-6f01b26a07d8",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:26:37.694Z",
+      "exitTime": "2026-12-22T10:26:49.427Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "712cbf34-af96-43c3-bd10-ed03cd9bbf35",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:26:17.679Z",
+      "exitTime": "2026-12-22T10:26:24.608Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1ea33057-b79b-45c9-b16b-9070e897a903",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:58.469Z",
+      "exitTime": "2026-12-22T10:26:06.518Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "eb04abd0-b72e-473d-bd5a-fd162bd5efb7",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:21:14.443Z",
+      "exitTime": "2026-12-22T10:25:41.372Z",
+      "durationMinutes": 5,
+      "totalCost": 3000
+    },
+    {
+      "id": "1fb522bf-a33b-4723-b690-29c423017ff8",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:08.717Z",
+      "exitTime": "2026-12-22T10:25:39.729Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e748b21a-c151-424e-ad15-5a0e9092bf97",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:14.294Z",
+      "exitTime": "2026-12-22T10:25:39.680Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c54a9145-93f1-4b0a-9354-d0c03dfd74b8",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:12.983Z",
+      "exitTime": "2026-12-22T10:25:39.533Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b30932a0-c36b-46bc-ad30-88de0cfa4786",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:14.837Z",
+      "exitTime": "2026-12-22T10:25:39.466Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "aeac479c-4dd3-4f0b-a4ff-1cd434076099",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:29.535Z",
+      "exitTime": "2026-12-22T10:25:39.462Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ada82778-7b85-44e0-ab19-3192a4820789",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:33.901Z",
+      "exitTime": "2026-12-22T10:25:39.241Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bd81817e-fd10-457d-a219-b6399e2c3af0",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:13.054Z",
+      "exitTime": "2026-12-22T10:25:29.698Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ae3ba624-bd8b-4091-8b3e-1171e3e430da",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:25:17.756Z",
+      "exitTime": "2026-12-22T10:25:21.336Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c22d807d-8d96-42d0-84b5-1023869c7086",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:53.760Z",
+      "exitTime": "2026-12-22T10:25:11.303Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e2487a31-5385-4d4f-a78e-254e5b7434fb",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:52.988Z",
+      "exitTime": "2026-12-22T10:25:06.704Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "dae7b249-cf0f-46af-a9ff-6c442adbf251",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:51.127Z",
+      "exitTime": "2026-12-22T10:24:52.659Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "222ba05e-0232-47ca-acfa-aa850ed51c01",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:42.757Z",
+      "exitTime": "2026-12-22T10:24:50.309Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bf0a8ea4-7cb3-446d-acc2-fd9186a0449e",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:37.409Z",
+      "exitTime": "2026-12-22T10:24:40.776Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "64433d02-4a62-48e9-bdce-9f4400d181a4",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:22.634Z",
+      "exitTime": "2026-12-22T10:24:31.335Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4b54ea7b-d17c-418a-ae7f-0deec6bbab1f",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:24:20.927Z",
+      "exitTime": "2026-12-22T10:24:26.703Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "2ed5f5d6-3b30-478c-bde5-ece2ccc7667b",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:23:30.219Z",
+      "exitTime": "2026-12-22T10:23:42.032Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "426fe1a4-896c-4c10-9074-c7fca1820a69",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:23:00.755Z",
+      "exitTime": "2026-12-22T10:23:27.843Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0ad603ca-1a2a-4659-8356-6287e61f83b1",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:21:15.868Z",
+      "exitTime": "2026-12-22T10:23:22.792Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "5445dbd1-d3e5-4d89-9c46-a767ac3a6c5d",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:23:02.533Z",
+      "exitTime": "2026-12-22T10:23:04.193Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d469748a-389d-4a69-b238-0ee609829f98",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:56.792Z",
+      "exitTime": "2026-12-22T10:22:59.218Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "27a97c61-cd0f-4a43-a98c-93fc7023e6f2",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:53.055Z",
+      "exitTime": "2026-12-22T10:22:58.105Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0e00644e-2247-4cdc-b669-3a343e67042b",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:33.994Z",
+      "exitTime": "2026-12-22T10:22:55.086Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d808c4dc-5026-42a1-9708-214315896677",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:44.807Z",
+      "exitTime": "2026-12-22T10:22:52.039Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d951e2aa-ec38-485f-86bc-26179ea8b477",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:46.188Z",
+      "exitTime": "2026-12-22T10:22:49.097Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bde9ad41-3eb1-4194-a542-03177f5c7b90",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:46.010Z",
+      "exitTime": "2026-12-22T10:22:48.932Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5f382959-d2eb-46ae-a73e-b1b14f7a7a02",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:22.867Z",
+      "exitTime": "2026-12-22T10:22:40.797Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "14e6026d-d820-42ae-9325-dbf627111da9",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:22:13.384Z",
+      "exitTime": "2026-12-22T10:22:15.722Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "59af7506-c24d-424d-a7ad-400ad90c619d",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:21:15.523Z",
+      "exitTime": "2026-12-22T10:22:11.221Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e5e27138-b50d-4176-be40-fb3d02b83a36",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:21:33.605Z",
+      "exitTime": "2026-12-22T10:21:56.229Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3d9ea340-78b8-425d-9053-13e61b10aff4",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:20:55.292Z",
+      "exitTime": "2026-12-22T10:20:59.567Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "25541e81-4222-4dd7-b163-086fa3bd4211",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:20:41.842Z",
+      "exitTime": "2026-12-22T10:20:51.578Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bcedca75-3ccf-4025-baa8-5f60532bf879",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:20:40.040Z",
+      "exitTime": "2026-12-22T10:20:48.448Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "044a6d8c-a6d6-4508-97dd-75d763cfd1fd",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:20:29.920Z",
+      "exitTime": "2026-12-22T10:20:38.395Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cd35b713-872f-4825-a150-ec42d90b3ab4",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:20:13.564Z",
+      "exitTime": "2026-12-22T10:20:25.310Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "90d9fb2a-e5fc-4ac5-8cd4-8111ae37c6c9",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:19:50.011Z",
+      "exitTime": "2026-12-22T10:20:15.141Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d84615d3-ae7b-412b-be59-163874976387",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:19:43.166Z",
+      "exitTime": "2026-12-22T10:19:46.674Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8763dbc8-2f5c-449f-8ed4-f5a7bd462237",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:19:00.073Z",
+      "exitTime": "2026-12-22T10:19:06.450Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6bc091a3-fe9b-4de9-a119-6219399c7b7b",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:18:02.652Z",
+      "exitTime": "2026-12-22T10:18:09.406Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9f158124-654f-4152-acd6-965604cb5ca4",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:18:03.691Z",
+      "exitTime": "2026-12-22T10:18:08.250Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a1899cdf-5af7-443b-8ee5-f5a56517d157",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.146Z",
+      "exitTime": "2026-12-22T10:17:56.224Z",
+      "durationMinutes": 6,
+      "totalCost": 3000
+    },
+    {
+      "id": "0b1cfcbf-dbe5-4abe-b4c6-03d0312fd386",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:17:09.893Z",
+      "exitTime": "2026-12-22T10:17:56.105Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "74245e82-267b-4699-b741-742d7cd0b020",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:17:53.592Z",
+      "exitTime": "2026-12-22T10:17:55.732Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "94ce0afd-c215-4a35-87b0-06a78dd7ae65",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:17:18.048Z",
+      "exitTime": "2026-12-22T10:17:32.488Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9d05cee4-a2c4-473d-86ec-73091e839546",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:16:36.322Z",
+      "exitTime": "2026-12-22T10:17:03.145Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "55281d69-b23d-4e6f-9d9a-c9adb2494241",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:15:39.179Z",
+      "exitTime": "2026-12-22T10:15:42.760Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "63a8875b-d88b-4a9e-a430-253c96dc26db",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:15:37.674Z",
+      "exitTime": "2026-12-22T10:15:42.152Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "66512e20-edd7-4f76-9b16-ed8fd3fb3844",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:15:10.151Z",
+      "exitTime": "2026-12-22T10:15:15.414Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bfb2108e-869f-4d52-afa5-9bcf2852786e",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:14:59.144Z",
+      "exitTime": "2026-12-22T10:15:05.312Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b92edc5a-0bf4-43dd-a2d2-e6b2358c1ee9",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:14:48.520Z",
+      "exitTime": "2026-12-22T10:14:54.210Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9ccb9521-ac56-42d7-866d-c190941230aa",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:14:39.624Z",
+      "exitTime": "2026-12-22T10:14:44.323Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a49d0de7-3315-4c2d-a786-f385789dbcbb",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:14:42.471Z",
+      "exitTime": "2026-12-22T10:14:44.246Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d2f5e7b9-84f5-4e3c-9427-ef53cf5ceac1",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:14:40.218Z",
+      "exitTime": "2026-12-22T10:14:42.097Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ea907845-fa3d-4c61-b073-fc77a88fdfe3",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:13:38.513Z",
+      "exitTime": "2026-12-22T10:13:53.291Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9bdbf2da-c6ef-4c88-a08f-7cc63fa6c5e3",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:13:48.287Z",
+      "exitTime": "2026-12-22T10:13:53.287Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "657a0ca7-1400-437e-8954-97bf16aeab00",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:13:12.646Z",
+      "exitTime": "2026-12-22T10:13:35.155Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "decd7438-7158-4b2b-b9c5-32bf456a8384",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:11.118Z",
+      "exitTime": "2026-12-22T10:13:06.329Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9ca84d56-0cf8-4afe-b19d-549c68d31abe",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.613Z",
+      "exitTime": "2026-12-22T10:12:44.911Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e2bf638b-7f37-4684-a970-be800d92aedd",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:40.603Z",
+      "exitTime": "2026-12-22T10:12:43.587Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b4b82a16-a01f-42c5-86a7-04054c9d3557",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.572Z",
+      "exitTime": "2026-12-22T10:12:34.542Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e66553f2-d003-495f-a11c-85eec7f983a6",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.751Z",
+      "exitTime": "2026-12-22T10:12:22.659Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0bbed6fc-714f-478a-84bf-a938d0c5de43",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.815Z",
+      "exitTime": "2026-12-22T10:12:22.638Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "92961741-222c-487d-b1e2-bc667afb6e53",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:17.016Z",
+      "exitTime": "2026-12-22T10:12:22.610Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c0bb7059-a687-4822-822d-cacaf45b8270",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:16.699Z",
+      "exitTime": "2026-12-22T10:12:22.037Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3ac847fc-65ae-4643-b1ce-15bcfe155f8f",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:14.021Z",
+      "exitTime": "2026-12-22T10:12:15.727Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "25382cf8-af17-400d-9b6f-071b7a350ce2",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:12:06.300Z",
+      "exitTime": "2026-12-22T10:12:11.644Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3986643d-a8ca-4a84-969e-9c4b56994a62",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:11:46.424Z",
+      "exitTime": "2026-12-22T10:12:09.613Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8cc6025e-fd05-49f5-86bd-181c14cb36d7",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:11:52.464Z",
+      "exitTime": "2026-12-22T10:12:06.497Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e2073672-8f27-4627-a4c3-75189c816c24",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:10:50.461Z",
+      "exitTime": "2026-12-22T10:12:05.319Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "27cf3fc9-dc73-4e91-bd71-7de050aabef4",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:11:34.486Z",
+      "exitTime": "2026-12-22T10:11:37.420Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c422aca1-1758-4360-8d22-b709ff4570b5",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:11:17.550Z",
+      "exitTime": "2026-12-22T10:11:35.097Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8f970dc3-b6e1-4bdc-98bd-81459feeffa0",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:10:50.244Z",
+      "exitTime": "2026-12-22T10:11:27.165Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8fb2dce7-4b67-4324-b1d2-58c86e289473",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:10:31.756Z",
+      "exitTime": "2026-12-22T10:10:47.171Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3a7e060b-478b-46eb-90a5-70d369efe365",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:08:14.533Z",
+      "exitTime": "2026-12-22T10:10:40.245Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "cfb3b30a-da42-4bff-8a0e-d1354d6d373f",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:04:04.730Z",
+      "exitTime": "2026-12-22T10:10:23.277Z",
+      "durationMinutes": 7,
+      "totalCost": 3000
+    },
+    {
+      "id": "1ceae66d-85f5-48c3-b8f6-f78ec33ae30e",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:54.567Z",
+      "exitTime": "2026-12-22T10:10:22.935Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "898efbc3-4739-4e6d-a9e0-3facb0f9d630",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:52.160Z",
+      "exitTime": "2026-12-22T10:10:18.544Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "0c1d0141-ac25-49d7-9383-1671254282b3",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:48.568Z",
+      "exitTime": "2026-12-22T10:10:09.426Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8497f109-6c9b-4372-b17f-1cea38179ad2",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:12.121Z",
+      "exitTime": "2026-12-22T10:10:09.083Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f6fe16c7-e54d-4b49-9feb-fd27301337a2",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:10:02.537Z",
+      "exitTime": "2026-12-22T10:10:08.607Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4c80873e-41db-456a-8009-13d8465619f2",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:13.350Z",
+      "exitTime": "2026-12-22T10:10:07.598Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1cae2fbd-497b-4eda-840c-a9414d2f92e1",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:08:37.140Z",
+      "exitTime": "2026-12-22T10:10:06.999Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "866e8800-6b02-4338-bcca-d4db532a2d62",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:12.683Z",
+      "exitTime": "2026-12-22T10:10:06.661Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c58d9513-f610-4028-9f3b-33164a4c4216",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:58.495Z",
+      "exitTime": "2026-12-22T10:10:00.849Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ddf89c2e-3869-4e27-b8c8-3e15ccdc378e",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:42.705Z",
+      "exitTime": "2026-12-22T10:09:47.194Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6ee0fad0-331f-4577-bc3a-85cf45ded411",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:09:39.527Z",
+      "exitTime": "2026-12-22T10:09:45.133Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "44f99df5-93c3-4e63-b52e-adf644bb766b",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:08.936Z",
+      "exitTime": "2026-12-22T10:09:42.508Z",
+      "durationMinutes": 80,
+      "totalCost": 6000
+    },
+    {
+      "id": "2de6e00a-ca02-4aa4-8dbe-0ddbd9c9a20a",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:04:03.024Z",
+      "exitTime": "2026-12-22T10:09:39.354Z",
+      "durationMinutes": 6,
+      "totalCost": 3000
+    },
+    {
+      "id": "7f2dc147-faab-4a59-a38f-d841b6fe80a0",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:04:59.180Z",
+      "exitTime": "2026-12-22T10:09:36.805Z",
+      "durationMinutes": 5,
+      "totalCost": 3000
+    },
+    {
+      "id": "86aee374-7731-4eb1-9720-36a614c99c55",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:08:55.273Z",
+      "exitTime": "2026-12-22T10:09:06.928Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1af370c7-a4da-4ab0-ad9b-e97ea87b7b8a",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:08:49.529Z",
+      "exitTime": "2026-12-22T10:08:51.931Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e3289981-bb8d-4512-94b3-e78f9d84f323",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:08:28.681Z",
+      "exitTime": "2026-12-22T10:08:34.423Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f9b9084e-a9e2-443a-b10f-1fe575ce1ae7",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:07:53.203Z",
+      "exitTime": "2026-12-22T10:08:01.857Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a7aa9dcc-6579-46f0-883a-a967bb3b2ef2",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:07:38.226Z",
+      "exitTime": "2026-12-22T10:07:40.364Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "822f2f42-a0e3-40fc-b583-6d4976eb5c5b",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:03:58.947Z",
+      "exitTime": "2026-12-22T10:07:30.927Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "a433e7a0-0fec-4b1c-b33f-8c2073445f6b",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:05:07.225Z",
+      "exitTime": "2026-12-22T10:07:30.435Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "9e5533e5-36b9-40d8-9cf8-f76b4958573c",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:05:09.289Z",
+      "exitTime": "2026-12-22T10:07:30.356Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "84f0b687-a413-4b6f-92b5-5b77dd72600e",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:05:08.373Z",
+      "exitTime": "2026-12-22T10:07:29.897Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "06c3aac5-c0cc-492b-81bc-c4acb3a00862",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:03:59.522Z",
+      "exitTime": "2026-12-22T10:05:05.180Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "4c100c8d-098c-48fa-87ba-3a68e51b103b",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:03:59.650Z",
+      "exitTime": "2026-12-22T10:05:05.124Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "7871852a-1a24-45a1-8217-b53f90864a4b",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:04:00.765Z",
+      "exitTime": "2026-12-22T10:05:04.887Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "773df67f-886f-4e5d-a97c-189cfe28b4d2",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:04:04.041Z",
+      "exitTime": "2026-12-22T10:04:06.967Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "2d499877-3182-431f-b774-e0a275b3de92",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:00.393Z",
+      "exitTime": "2026-12-22T10:04:04.063Z",
+      "durationMinutes": 45,
+      "totalCost": 3000
+    },
+    {
+      "id": "1316be2a-9319-46ae-90df-52f336f91f92",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T10:03:47.345Z",
+      "exitTime": "2026-12-22T10:04:00.146Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3f3b06c1-b696-4887-8534-3dfaf5898fac",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:42.387Z",
+      "exitTime": "2026-12-22T10:03:48.361Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "454e1438-1f4a-40a6-9ff9-d9456dbfc60f",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:28.786Z",
+      "exitTime": "2026-12-22T10:03:48.123Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "4cb76221-34f1-4841-a589-e8ae37b8e3b9",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:28.783Z",
+      "exitTime": "2026-12-22T10:03:47.341Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "8e006f78-281e-4d21-89dc-89bab6ea18d0",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:28.790Z",
+      "exitTime": "2026-12-22T10:03:47.138Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "94c43690-13d2-4d60-bb40-7b64e0fb5711",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:28.837Z",
+      "exitTime": "2026-12-22T10:03:47.077Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "5ae688d8-112a-4e6f-988b-55c36f4455c9",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:28.841Z",
+      "exitTime": "2026-12-22T10:03:47.011Z",
+      "durationMinutes": 44,
+      "totalCost": 3000
+    },
+    {
+      "id": "9854d877-7ec5-412b-b58c-a9537dc10da5",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:19:58.946Z",
+      "exitTime": "2026-12-22T09:20:27.058Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5f675fca-ecdc-4a25-bd90-0804b0ce3770",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:11.901Z",
+      "exitTime": "2026-12-22T09:20:26.721Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "606dbbd1-aec0-43b7-a275-9f3f9f139ee7",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:48:43.251Z",
+      "exitTime": "2026-12-22T09:20:24.066Z",
+      "durationMinutes": 32,
+      "totalCost": 3000
+    },
+    {
+      "id": "a1787210-4715-49d2-9bef-b44cbf784940",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:53:05.831Z",
+      "exitTime": "2026-12-22T09:20:09.724Z",
+      "durationMinutes": 28,
+      "totalCost": 3000
+    },
+    {
+      "id": "e153a86f-2e89-4430-a683-87eb20d57869",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:20:05.245Z",
+      "exitTime": "2026-12-22T09:20:07.686Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "a9045baa-608d-4fea-931e-aa084e2ae08a",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:16:11.966Z",
+      "exitTime": "2026-12-22T09:19:58.848Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "8293f004-9bb7-4b68-870d-99ce98b2e508",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:16:11.725Z",
+      "exitTime": "2026-12-22T09:19:58.497Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "781e811c-3a96-40d6-af34-d6f2ac466c6c",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:18:29.899Z",
+      "exitTime": "2026-12-22T09:18:32.241Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1a2683c8-9371-4f9a-9941-2fdeb31ae863",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:18:21.886Z",
+      "exitTime": "2026-12-22T09:18:29.891Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "91cc0d8c-1287-41b5-b2b8-1f5764315073",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:18:23.484Z",
+      "exitTime": "2026-12-22T09:18:25.706Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e982a62e-bc02-4019-9ff8-4fe857609312",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:17:24.925Z",
+      "exitTime": "2026-12-22T09:18:14.166Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3ed5db02-3674-4fd9-8ec9-bf5c5dee9b57",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:17:41.536Z",
+      "exitTime": "2026-12-22T09:17:43.430Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ae271b13-3ea6-4de8-b3d7-e70ac4fe7c14",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:16:59.724Z",
+      "exitTime": "2026-12-22T09:17:24.817Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "757cd51a-9130-4f89-9f8c-23c5396be644",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:16:38.120Z",
+      "exitTime": "2026-12-22T09:17:19.207Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e7010dda-7c5a-43d9-b615-457e91d48b0d",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:37.100Z",
+      "exitTime": "2026-12-22T09:17:02.347Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "cb9e8d60-153d-480f-87d8-18faa81c2900",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:16:51.602Z",
+      "exitTime": "2026-12-22T09:16:59.217Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c1fe383a-fa4c-455f-8fec-86df5fdf8fac",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:57.089Z",
+      "exitTime": "2026-12-22T09:16:32.844Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "e1095e84-ee4b-415c-b162-791a71e751ba",
+      "slotId": "A2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-16T08:30:01.990Z",
+      "exitTime": "2026-12-22T09:16:22.596Z",
+      "durationMinutes": 8687,
+      "totalCost": 435000
+    },
+    {
+      "id": "a13dc2cc-e68d-458b-b656-2d2ea0c5c04e",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:36:11.398Z",
+      "exitTime": "2026-12-22T09:16:02.769Z",
+      "durationMinutes": 40,
+      "totalCost": 3000
+    },
+    {
+      "id": "a33111e7-0390-465c-aba2-3847bca18832",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:55.271Z",
+      "exitTime": "2026-12-22T09:16:02.091Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d162ea15-2d94-4cc0-9fa0-bf65bcd8713a",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:42.063Z",
+      "exitTime": "2026-12-22T09:15:50.134Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c15c42bb-fdbd-40aa-b094-38a8db7c1e93",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:42.074Z",
+      "exitTime": "2026-12-22T09:15:50.079Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "dfedcc09-7d42-4f7f-8cd0-1aac07f9c6e9",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:42.070Z",
+      "exitTime": "2026-12-22T09:15:50.069Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b7e486f1-b4b6-4b85-8168-f292ade956d6",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:42.067Z",
+      "exitTime": "2026-12-22T09:15:50.064Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "692efcd1-72c9-4b50-94e8-1134dab604e1",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:15:42.060Z",
+      "exitTime": "2026-12-22T09:15:50.060Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "e9abf02f-8d00-44b7-98af-2e4f23a2538d",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:51:11.434Z",
+      "exitTime": "2026-12-22T09:14:53.347Z",
+      "durationMinutes": 24,
+      "totalCost": 3000
+    },
+    {
+      "id": "73af6dc4-ebc1-409d-8ce9-2106ff49c17a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:28.294Z",
+      "exitTime": "2026-12-22T09:14:51.558Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "57ba2fba-c298-444c-a5e4-5dcec5b2eb0a",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:28.644Z",
+      "exitTime": "2026-12-22T09:14:42.182Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3ac23bda-7b9b-44c5-af5c-21dd520de5a6",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:28.299Z",
+      "exitTime": "2026-12-22T09:14:40.560Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "487433a9-27ae-409a-903b-5e3a8252e5ac",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:28.297Z",
+      "exitTime": "2026-12-22T09:14:34.881Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "c23768d8-0528-41f8-a6d3-4b9291ece07e",
+      "slotId": "B3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:15.485Z",
+      "exitTime": "2026-12-22T09:14:25.661Z",
+      "durationMinutes": 93,
+      "totalCost": 6000
+    },
+    {
+      "id": "a4d95927-8ccc-4a15-895d-d9a80b234ec3",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:59.472Z",
+      "exitTime": "2026-12-22T09:14:24.070Z",
+      "durationMinutes": 24,
+      "totalCost": 3000
+    },
+    {
+      "id": "ad399b68-3a25-4ab2-85c7-1cc7f8c5e43a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T09:14:22.342Z",
+      "exitTime": "2026-12-22T09:14:23.879Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1dc18594-72b9-4797-a2d8-a3a3f3cbc2ea",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:56.040Z",
+      "exitTime": "2026-12-22T08:53:02.406Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "89a47887-762f-492f-bdf4-af1b05eae09e",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:49:24.575Z",
+      "exitTime": "2026-12-22T08:51:09.892Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "990ae0b6-8fb7-4276-bcfa-021214d53d5e",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:52.555Z",
+      "exitTime": "2026-12-22T08:50:54.262Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "f0de0437-7334-4ac3-8736-c530fcd5105f",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:25.837Z",
+      "exitTime": "2026-12-22T08:50:53.915Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7ebd5103-b58d-46ad-b0e0-af4b7b2818f5",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:06.175Z",
+      "exitTime": "2026-12-22T08:50:30.753Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "9ef72725-ca97-4413-959a-db4f749c0e6b",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:50:00.034Z",
+      "exitTime": "2026-12-22T08:50:02.361Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8d38fba8-75cc-4dd3-81f7-14bc57cc057e",
+      "slotId": "B1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:44:25.263Z",
+      "exitTime": "2026-12-22T08:50:00.303Z",
+      "durationMinutes": 66,
+      "totalCost": 6000
+    },
+    {
+      "id": "1f53647a-71eb-4dbc-b76b-96d4f4008f9a",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:49:45.024Z",
+      "exitTime": "2026-12-22T08:50:00.037Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8a8468cb-8f08-4eee-9dc5-c2d6b5fe1ce7",
+      "slotId": "B2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:15.483Z",
+      "exitTime": "2026-12-22T08:49:35.562Z",
+      "durationMinutes": 68,
+      "totalCost": 6000
+    },
+    {
+      "id": "e03f2117-153c-40a0-8f1f-49aa77681120",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:14.374Z",
+      "exitTime": "2026-12-22T08:49:18.741Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "94c5f5db-f44f-431f-aa22-3b837794620b",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:49.258Z",
+      "exitTime": "2026-12-22T08:47:52.488Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4c095b92-a7e1-444d-a9c5-1770938aaa96",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:46:26.195Z",
+      "exitTime": "2026-12-22T08:47:45.364Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "86c2cf30-8462-4330-b494-1d494d619782",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:18.727Z",
+      "exitTime": "2026-12-22T08:47:29.235Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "76f58731-d568-40c9-8e91-f0272c3a5c54",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:01.704Z",
+      "exitTime": "2026-12-22T08:47:27.872Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1aabc024-2cd6-49c0-b2a1-326434759dd9",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:47:04.393Z",
+      "exitTime": "2026-12-22T08:47:16.497Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "434bd9b1-64e6-47c2-8bf1-e0e47d67aa61",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:45:16.304Z",
+      "exitTime": "2026-12-22T08:47:10.587Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "a86b5f6b-9cbb-4c67-93b4-2c32471d849c",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:46:05.140Z",
+      "exitTime": "2026-12-22T08:46:34.201Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "fe4cef32-8b1e-4f96-85a6-1cc4eac56ee2",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:46:29.051Z",
+      "exitTime": "2026-12-22T08:46:33.869Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ab3099cb-ec64-423e-aa39-5de5e4614384",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:45:19.832Z",
+      "exitTime": "2026-12-22T08:45:53.927Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4f18897f-94ab-4a12-81a2-c6df8a7bc9c4",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:43:36.817Z",
+      "exitTime": "2026-12-22T08:45:53.893Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "79135891-a261-4d5b-b7c3-42030cd17c6d",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:45:06.659Z",
+      "exitTime": "2026-12-22T08:45:12.992Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "6e8cb27e-ea23-441a-b906-3f5c8b3408cd",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:44:53.080Z",
+      "exitTime": "2026-12-22T08:45:02.782Z",
+      "durationMinutes": 61,
+      "totalCost": 6000
+    },
+    {
+      "id": "506a9f83-446a-497e-833a-f71590d264ab",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:44:03.369Z",
+      "exitTime": "2026-12-22T08:44:55.667Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "823e6fea-658c-405a-b21a-91de77adf6f7",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:44:06.985Z",
+      "exitTime": "2026-12-22T08:44:11.665Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "cdac5207-c40b-486b-af10-60c8a60f890c",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:43:40.933Z",
+      "exitTime": "2026-12-22T08:43:55.733Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1dafc0d5-8b56-47af-926e-6a225843a9d4",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:41:49.190Z",
+      "exitTime": "2026-12-22T08:43:19.568Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "052b93e2-91d6-46ca-9109-618ccb5f1f9f",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:41:00.794Z",
+      "exitTime": "2026-12-22T08:41:17.601Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "407ed5be-cffd-4e68-960a-9cb64a33ad9b",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:37:27.270Z",
+      "exitTime": "2026-12-22T08:40:56.072Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "995d8bd3-5e39-42c3-ba6c-ff73f3d7c46a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:39:29.441Z",
+      "exitTime": "2026-12-22T08:40:54.113Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "38e7f162-3d73-4558-a4ca-02d361f79735",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:39:45.847Z",
+      "exitTime": "2026-12-22T08:39:48.512Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "bffa8d1e-01df-4408-93b0-5aafb3cbf434",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:39:34.665Z",
+      "exitTime": "2026-12-22T08:39:43.637Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "08a82bcc-01d7-4bef-ba24-06dfd374fe84",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:37:24.582Z",
+      "exitTime": "2026-12-22T08:39:27.580Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "d6ad7b59-e4ed-45df-9c36-b88c64a8ec48",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:39:12.873Z",
+      "exitTime": "2026-12-22T08:39:16.588Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "103fe5a2-d1c5-44ca-a1e3-32bd63f40ef6",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:39:04.026Z",
+      "exitTime": "2026-12-22T08:39:10.217Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4df77dbd-e9cb-45fc-8256-3c8eab961361",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:33:30.670Z",
+      "exitTime": "2026-12-22T08:39:01.999Z",
+      "durationMinutes": 6,
+      "totalCost": 3000
+    },
+    {
+      "id": "f1d31d1d-dcf4-4029-81f8-01f4a74d244f",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:35:51.524Z",
+      "exitTime": "2026-12-22T08:37:25.283Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "9db8c4ae-b23e-4f3e-a174-be6efef7fb6a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:35:09.981Z",
+      "exitTime": "2026-12-22T08:37:17.755Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "87aa1941-6872-4a3c-9d92-848729025b5c",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:32:35.776Z",
+      "exitTime": "2026-12-22T08:35:52.068Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "e6e39e19-23f8-4fb3-9a53-66970856ac53",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:34:53.585Z",
+      "exitTime": "2026-12-22T08:34:59.622Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "4b18c295-f17d-4305-912f-0f1ce078932a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:33:55.328Z",
+      "exitTime": "2026-12-22T08:34:59.095Z",
+      "durationMinutes": 2,
+      "totalCost": 3000
+    },
+    {
+      "id": "f58fb585-58c3-4264-94eb-1882a94d1f4a",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:33:48.154Z",
+      "exitTime": "2026-12-22T08:33:50.741Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "1caf56e0-c1d9-4eab-b9d4-6e9fecf4e9b8",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:45:21.536Z",
+      "exitTime": "2026-12-22T08:33:40.928Z",
+      "durationMinutes": 49,
+      "totalCost": 3000
+    },
+    {
+      "id": "a4a805f4-02c8-4ef0-9577-6c86cccdd048",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:12.145Z",
+      "exitTime": "2026-12-22T08:33:26.933Z",
+      "durationMinutes": 47,
+      "totalCost": 3000
+    },
+    {
+      "id": "72bad950-945d-4875-a67d-307b75950225",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:32:27.433Z",
+      "exitTime": "2026-12-22T08:32:31.708Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "ecf054f8-584b-4a64-8a43-0518919d90fd",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:57.538Z",
+      "exitTime": "2026-12-22T08:32:10.276Z",
+      "durationMinutes": 45,
+      "totalCost": 3000
+    },
+    {
+      "id": "ac2ae050-a9ab-46a8-8b01-7a5ee2ffca96",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:31:55.845Z",
+      "exitTime": "2026-12-22T08:32:10.103Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "b8661206-eedb-498d-b51e-ab32fcedbd63",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:30:53.283Z",
+      "exitTime": "2026-12-22T08:31:20.989Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3c8543ab-c33a-493e-818a-1bbffdd85981",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:22:11.216Z",
+      "exitTime": "2026-12-22T08:30:55.650Z",
+      "durationMinutes": 9,
+      "totalCost": 3000
+    },
+    {
+      "id": "fcaaf41b-de75-4b86-a41c-1aebad4d555f",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T08:30:31.985Z",
+      "exitTime": "2026-12-22T08:30:40.749Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f244f45d-b1f9-45b3-87a8-6a4bc76a207b",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:00.637Z",
+      "exitTime": "2026-12-22T08:21:53.329Z",
+      "durationMinutes": 36,
+      "totalCost": 3000
+    },
+    {
+      "id": "cedb3f7a-adfc-4166-9a28-76a11d79b7d5",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:51.675Z",
+      "exitTime": "2026-12-22T07:47:57.140Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7e8a454f-5717-4911-a1b5-35abbfa03cca",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:47.638Z",
+      "exitTime": "2026-12-22T07:47:52.852Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "98421613-7859-44e0-a86a-78b1b4ec933c",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:37.575Z",
+      "exitTime": "2026-12-22T07:47:43.584Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "569306d8-7d58-4cd5-bcb4-3c484ea066a7",
+      "slotId": "C1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:11.542Z",
+      "exitTime": "2026-12-22T07:47:31.648Z",
+      "durationMinutes": 6,
+      "totalCost": 3000
+    },
+    {
+      "id": "9ba340a6-1ad8-4f5c-99e7-923a7c1e727f",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:47:02.491Z",
+      "exitTime": "2026-12-22T07:47:04.561Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7ed1c544-b1af-41ba-bd7a-34b7fa5f3134",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:56.594Z",
+      "exitTime": "2026-12-22T07:47:02.886Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "49be0f24-5eb7-49a3-9b9d-f33052508fc8",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:27.877Z",
+      "exitTime": "2026-12-22T07:46:31.805Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "7f7529a6-8f52-49bc-8733-eb3ee93f312c",
+      "slotId": "A3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:10.651Z",
+      "exitTime": "2026-12-22T07:46:13.681Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "f9019487-3878-4740-8108-dafe1cc7c2e8",
+      "slotId": "A1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:10.712Z",
+      "exitTime": "2026-12-22T07:46:13.626Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "d84e5e1f-e0f9-4ae7-bc94-1075faa567d5",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:00.930Z",
+      "exitTime": "2026-12-22T07:46:09.977Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "fd4956bc-188b-45d0-949c-3322913e2731",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:46:03.527Z",
+      "exitTime": "2026-12-22T07:46:09.824Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "8644ac3c-155d-434c-a476-4adfca626722",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:45:44.783Z",
+      "exitTime": "2026-12-22T07:45:53.443Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "5e0b119d-4a26-4ffe-8790-0bbd8585cd26",
+      "slotId": "D1",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:13.232Z",
+      "exitTime": "2026-12-22T07:45:45.566Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "c43f85f2-225e-4429-b353-da44da57c362",
+      "slotId": "C2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:11.548Z",
+      "exitTime": "2026-12-22T07:45:36.668Z",
+      "durationMinutes": 4,
+      "totalCost": 3000
+    },
+    {
+      "id": "c589146a-f5a2-4830-a02d-574aaceed278",
+      "slotId": "D2",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:13.235Z",
+      "exitTime": "2026-12-22T07:45:11.071Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "90f95c74-76b0-41b8-863d-d304f7534e3b",
+      "slotId": "C3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:11.557Z",
+      "exitTime": "2026-12-22T07:45:07.597Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
+    {
+      "id": "dd6d2eff-c69f-4611-b50b-be8b454de8e3",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:44:43.072Z",
+      "exitTime": "2026-12-22T07:44:51.394Z",
+      "durationMinutes": 1,
+      "totalCost": 3000
+    },
+    {
+      "id": "3a10e8c5-4728-45e4-a88e-e6324e09ec1a",
+      "slotId": "D3",
+      "plate": "Anonim (Karcis)",
+      "entryTime": "2026-12-22T07:42:13.237Z",
+      "exitTime": "2026-12-22T07:44:40.374Z",
+      "durationMinutes": 3,
+      "totalCost": 3000
+    },
     {
       "id": "4fe053f0-5fef-4afe-9360-9d86d778de5f",
       "ticketId": "00c519c3-7720-4d59-80f0-1925bee9399c",

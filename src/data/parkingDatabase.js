@@ -112,8 +112,15 @@ function readDatabase() {
 const database = readDatabase();
 const { parkingSlots, tickets, transactionLogs, alarmLogs } = database;
 
+const saveListeners = [];
+
 function saveDatabase() {
   writeDatabase({ parkingSlots, tickets, transactionLogs, alarmLogs });
+  saveListeners.forEach(listener => listener());
 }
 
-module.exports = { parkingSlots, tickets, transactionLogs, alarmLogs, saveDatabase };
+function onSave(listener) {
+  saveListeners.push(listener);
+}
+
+module.exports = { parkingSlots, tickets, transactionLogs, alarmLogs, saveDatabase, onSave };

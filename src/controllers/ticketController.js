@@ -57,7 +57,9 @@ function completeTicket(ticket, slot, scannedAt = new Date()) {
 
   ticket.status = 'SCANNED';
   ticket.scannedAt = exitTime.toISOString();
-  slot.status = 'KOSONG';
+  // slot.status = kondisi fisik dari sensor, jangan ditimpa di sini.
+  // Kalau tiket selesai saat mobil masih di slot, tunggu sensor KOSONG tanpa menagih lagi.
+  slot.awaitingClear = slot.status === 'TERISI';
   slot.currentPlate = null;
   slot.entryTime = null;
   slot.activeTicketId = null;

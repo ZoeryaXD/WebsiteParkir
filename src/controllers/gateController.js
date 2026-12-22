@@ -1,6 +1,10 @@
 const { parkingSlots, saveDatabase } = require('../data/parkingDatabase');
 const bookingController = require('./bookingController');
 const ticketController = require('./ticketController');
+const mqttService = require('../services/mqttService');
+
+const GATE_REQ_COOLDOWN_MS = 8000; // Sinkron dengan AUTO_CLOSE_MS (6 dtk) + GATE_COOLDOWN_MS (2 dtk)
+const recentGrantedPlates = new Map();
 
 exports.checkGateAccess = async (req, res) => {
   const { plateNumber } = req.body;
@@ -15,6 +19,41 @@ exports.checkGateAccess = async (req, res) => {
   }
 
   const normalizedPlate = bookingController.normalizePlate(plateNumber);
+  if (!normalizedPlate) {
+    return res.status(400).json({
+      success: false,
+      message: 'plateNumber tidak mengandung huruf atau angka valid'
+    });
+  }
+
+  if (!mqttService.isConnected()) {
+    return res.status(503).json({
+      success: false,
+      access: 'ERROR',
+      message: 'Broker MQTT belum terhubung, perintah palang tidak dikirim.',
+      gateOpen: false,
+      printTicket: false,
+      commands: { openGate: false, printTicket: false }
+    });
+  }
+
+  // Bersihkan cooldown lama & cegah spam request CV untuk plat yang baru saja dibuka
+  const now = Date.now();
+  for (const [plate, ts] of recentGrantedPlates) {
+    if (now - ts >= GATE_REQ_COOLDOWN_MS) recentGrantedPlates.delete(plate);
+  }
+  if (recentGrantedPlates.has(normalizedPlate)) {
+    return res.status(200).json({
+      success: false,
+      access: 'COOLDOWN',
+      duplicate: true,
+      message: 'Plat baru saja diproses di gerbang, tunggu sebentar.',
+      gateOpen: false,
+      printTicket: false,
+      commands: { openGate: false, printTicket: false }
+    });
+  }
+
   const bookedSlot = parkingSlots.find(
     slot => slot.bookedPlate && bookingController.normalizePlate(slot.bookedPlate) === normalizedPlate
   );
@@ -25,6 +64,7 @@ exports.checkGateAccess = async (req, res) => {
 
   if (bookedSlot) {
     if (bookedSlot.status !== 'KOSONG' || bookedSlot.bookingDetectedAt) {
+      mqttService.publishGateDenied('BOOKING_TIDAK_VALID');
       return res.status(409).json({
         success: false,
         access: 'DENIED',
@@ -37,15 +77,18 @@ exports.checkGateAccess = async (req, res) => {
 
     const bookingTicket = ticketController.getTicketByBookingId(bookedSlot.bookingId);
     if (!bookingTicket || bookingTicket.status !== 'ACTIVE') {
+      mqttService.publishGateDenied('BOOKING_TIDAK_VALID');
       return res.status(409).json({ success: false, message: 'Tiket booking tidak aktif.' });
     }
 
     bookingController.markBookingDetected(bookedSlot, 'GATE', io);
-    bookedSlot.status = 'TERISI';
     bookedSlot.currentPlate = bookedSlot.bookedPlate;
     bookedSlot.entryTime = new Date();
     saveDatabase();
     io.emit('SLOT_UPDATE', parkingSlots);
+    mqttService.publishGateOpen('BOOKING', bookedSlot.id);
+    recentGrantedPlates.set(normalizedPlate, Date.now());
+
     return res.json({
       success: true,
       access: 'GRANTED',
@@ -62,6 +105,7 @@ exports.checkGateAccess = async (req, res) => {
 
   const allocatedSlot = availableSlots[0];
   if (!allocatedSlot) {
+    mqttService.publishGateDenied('PENUH');
     return res.status(409).json({
       success: false,
       access: 'DENIED',
@@ -77,13 +121,14 @@ exports.checkGateAccess = async (req, res) => {
     slot: allocatedSlot,
     plateNumber: plateNumber.trim().toUpperCase()
   });
-  allocatedSlot.status = 'TERISI';
   allocatedSlot.currentPlate = ticket.plateNumber;
   allocatedSlot.entryTime = new Date(ticket.printedAt);
-  const ticketPresentation = await ticketController.createTicketPresentation(ticket);
   saveDatabase();
   io.emit('SLOT_UPDATE', parkingSlots);
+  mqttService.publishGateOpen('TIKET', allocatedSlot.id);
+  recentGrantedPlates.set(normalizedPlate, Date.now());
 
+  const ticketPresentation = await ticketController.createTicketPresentation(ticket);
   return res.json({
     success: true,
     access: 'GRANTED',
